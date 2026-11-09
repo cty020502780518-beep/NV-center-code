@@ -95,7 +95,7 @@ for s in axM.spines.values(): s.set_visible(False)
 axB = fig.add_subplot(gs[0, 1])
 axB.set_xlim(0, 10); axB.set_ylim(0, 10); axB.axis("off")
 axB.set_title("(b) Physics-prior cascaded network\n"
-              "replaces hardware power stabilization",
+              "reduces reliance on hardware power stabilization",
               fontsize=10.5, fontweight="bold", loc="left")
 
 BOXES = []
@@ -147,10 +147,11 @@ axC.set_xticks(range(4)); axC.set_xticklabels(names, fontsize=8.6)
 axC.set_ylabel("Temperature MAE (°C)", fontsize=10)
 axC.set_ylim(0, 2.75)
 axC.set_title("(c) 110 measured tests, all 9 states\n"
-              "7× lower error than single-L",
+              "7-fold lower MAE than single-L",
               fontsize=10.5, fontweight="bold", loc="left")
 axC.tick_params(labelsize=9)
-axC.text(0.97, 0.80, "96.4% of tests < 0.6 °C\nGUM $U$ = ±0.61 °C ($k$=1)",
+axC.text(0.97, 0.80, "96.4% of tests < 0.6 °C\n"
+         r"GUM $u_{\mathrm{c}}$ = 0.61 °C ($k$=1)",
          transform=axC.transAxes, ha="right", va="top", fontsize=8.8,
          bbox=dict(boxstyle="round,pad=0.35", fc="#EAF2F8",
                    ec=OKABE["blue"], lw=0.9))
