@@ -1,0 +1,9 @@
+{
+  "runs_replayed": 24,
+  "new_control_weights": 15,
+  "existing_weights_reused_and_verified": 9,
+  "all_saved_classes_temperature_predictions_and_metrics_match": true,
+  "source_splits_disjoint": true,
+  "original_manuscripts_figures_models_and_existing_results_unchanged": true,
+  "calibration_coefficients_match_released_table": true
+}
