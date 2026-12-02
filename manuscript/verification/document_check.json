@@ -1,0 +1,120 @@
+{
+  "main": {
+    "page_count": 12,
+    "bytes": 1760194,
+    "pages": [
+      {
+        "page": 1,
+        "characters": 3610,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 2,
+        "characters": 3569,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 3,
+        "characters": 2600,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 4,
+        "characters": 3549,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 5,
+        "characters": 1920,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 6,
+        "characters": 3134,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 7,
+        "characters": 3018,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 8,
+        "characters": 3027,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 9,
+        "characters": 3115,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 10,
+        "characters": 3623,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 11,
+        "characters": 3355,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 12,
+        "characters": 1100,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      }
+    ],
+    "log_problems": [],
+    "sha256": "4af2a0bead136d2b85c9b1fb62d6ce876be617e5644be04a2ae7845acb0610ac"
+  },
+  "supplementary": {
+    "page_count": 5,
+    "bytes": 91525,
+    "pages": [
+      {
+        "page": 1,
+        "characters": 3219,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 2,
+        "characters": 2938,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 3,
+        "characters": 3455,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 4,
+        "characters": 2973,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      },
+      {
+        "page": 5,
+        "characters": 2218,
+        "unresolved_marker": false,
+        "text_outside_page": []
+      }
+    ],
+    "log_problems": [],
+    "sha256": "4908c69bcd003f9d69deb0baef117883a50bb7f70d34e8514ffb6d9c14e03145"
+  }
+}

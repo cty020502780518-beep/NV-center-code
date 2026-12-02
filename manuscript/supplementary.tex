@@ -1,0 +1,117 @@
+\documentclass[12pt]{iopjournal}
+\usepackage{amsmath,amssymb,booktabs,array,microtype,placeins}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\fancyhead[L]{\small\textsf{Supplementary material}}
+\fancyhead[R]{\small Chu et al.}
+\setlength{\oddsidemargin}{3mm}
+\setlength{\evensidemargin}{3mm}
+\fancyhfoffset[L]{0pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thesection}{S\arabic{section}}
+\newcommand{\degC}{\,^{\circ}\mathrm{C}}
+\begin{document}
+\title{Supplementary material for ``Lineshape-guided calibration selection for nitrogen-vacancy thermometry under varying laser and microwave powers''}
+\author{Tianyu Chu, Libin Huang, Liye Zhao and Yuhai Wang}\par
+\email{huanglibin@seu.edu.cn}
+
+\section{Source collections and lineage}
+The released code snapshot used for reconstruction is commit \texttt{1c8b1d4be84d972d344666fe8adb2889d57be671} of the public NV-centre repository. Numerical arrays, calibration records and file manifests accompany this manuscript. The reconstruction preserves the original three released network checkpoints. No new physical acquisition was performed for the retrospective controls.
+
+The source directory contains 104 files and 103 distinct spectral arrays. The training directory contains 96 files and 95 distinct arrays. We retained both copies of the duplicated training spectrum to reproduce its weight in the original calibration. The file-level indices are listed in \texttt{data/targeted/original\_calibration\_ids.json}.
+
+Before training, three spectra at 50\% laser excitation and 0 dBm were flagged because repeated measurements disagreed and their errors were large. The affected temperatures were $42$, $48$ and $68\degC$. These records were excluded from training and augmentation. Applying the same screen to the original collection leaves 100 unique spectra.
+
+The experimenter identifies the 100 evaluation spectra without an exact numerical match in the source pool as experimentally measured test spectra. The 50\,000 augmented training spectra and the 5000 model-selection spectra are separate collections. Of the ten exact source-pool matches among the 110 evaluation records, two also match training inputs and three were previously flagged for poor repeatability. All 100 nonmatching workbooks identify openpyxl as their creator, share a workbook creation date and report a constant error bar across their 200 frequency points. Pointwise error bars vary within the 103 distinct source spectra. For 93 of the 100, the closest waveform candidate in the numerical comparison belongs to the training pool (\texttt{data/secondary\_lineage\_audit.csv}). These observations concern the exported files. They cannot determine the acquisition or processing history of individual scans. On the 100 nonmatching records the global and state-specific fitted readouts gave $0.593$ and $0.261\degC$ MAE. On the ten exact source-pool matches they gave $1.156$ and $0.752\degC$. Excluding only the two exact training matches left 108 records. On these records, MAE was $0.638\degC$ for the global fit, $0.405\degC$ for state offsets with a shared slope, $0.304\degC$ for state offsets and slopes, and $0.305\degC$ for Stage I plus Stage II. The classifier recovered 107 of the 108 recorded settings.
+
+\section{Calibration models and implementation}
+\subsection{Fitting and shared-input comparison}
+The primary double-Lorentzian implementation fits the original 200-point spectra with a constant baseline. Its parameters are baseline $c$, two signed amplitudes, two resonance centres and two half-widths. The initial centres are placed $\pm2$ MHz around the minimum-signal frequency, with initial half-widths of 3 MHz. The implemented centre bounds are 2800--2950 MHz and half-width bounds are 0.5--20 MHz; amplitude and baseline bounds follow the released contrast convention. Fits use nonlinear least squares with up to 5000 function evaluations. A more constrained fitter with a linear baseline was used in an earlier estimator-sensitivity check, but is not mixed into the main nested comparison. The accompanying replay script contains the exact primary implementation.
+
+Write $u=T_{\rm ref}-60$. The nested forward models are
+\begin{align}
+ D&=a_g+k_gu, &&\text{global},\\
+ D&=a_i+k_cu, &&\text{state offsets},\\
+ D&=a_i+k_iu, &&\text{state offsets and slopes}.
+\end{align}
+For the offset model, a design matrix with nine state-indicator columns and one temperature column is fitted jointly. Thus $k_c$ is a common coefficient estimated alongside the nine offsets. The resulting $k_c$ is $-0.0904252541$ MHz K$^{-1}$. Inversion uses the inferred state for the main results. A power label changes this conversion, not the fitted doublet centre.
+
+The exact released per-state coefficients are listed in table~\ref{tab:cal}. These derive from the original 96-file input, including the duplicate weight. The 50\%/0 dBm state contains 17 unique calibration records. Earlier characterisation of a larger source collection should not be confused with this actual training calibration.
+
+\begin{table}[tb]\centering
+\caption{Released apparatus-specific calibration. $D=k_iT+b_i$ uses MHz and $^{\circ}$C. The centred offset is $a_i=D_i(60\degC)$. The final column is the number of calibration files, including original duplicate weighting.}\label{tab:cal}
+\input{data/table_calibration.tex}
+\end{table}
+
+With the original global coefficients ($k=-0.090262$ MHz K$^{-1}$ and $b=2872.1727$ MHz), the MAE on the 110 archived spectra is $0.636\degC$. Refitting the global line to the same 96 files used for the conditional models gives $0.644\degC$. Both calculations use the same fitted resonance centres.
+
+Recorded-state conditional fitting gives MAEs of $0.416\degC$ for offsets only and $0.320\degC$ for offsets and slopes. Using inferred states gives $0.406\degC$ and $0.306\degC$. One state error happens to improve aggregate temperature error. Its effect should not be interpreted as a benefit of using an incorrect state. Complete per-record predictions are provided for paired comparison.
+
+\section{Source-held-out partitions}
+The 100 screened original spectra cover 51 combinations of excitation state and temperature. Of these combinations, 47 have two measurements, three have one, and one has three. We exchanged repeat records between calibration and test sets in two directions, retaining singletons for calibration. Each split contains 51 calibration records and 49 test records. One spectrum appears in both test sets, giving 97 distinct spectra across the 98 predictions. We used file creation order to assign repeats reproducibly. Acquisition dates could not be inferred from that order.
+
+We used recorded states to evaluate the calibration separately from the classifier. For the classifier comparison, each repeat split supplied 42 training templates at temperatures other than $60\degC$. The nine calibration-side measurements at $60\degC$ were reserved for checkpoint selection.
+
+The temperature split used 55 spectra at $40$, $60$ and $80\degC$ for calibration. Of these, the 36 endpoint spectra served as classifier templates and the 19 at $60\degC$ were reserved for checkpoint selection. The other 45 spectra formed the test set. Table~\ref{tab:raw} reports temperature errors using recorded states. The record indices are listed in \texttt{data/targeted/protocol.json}.
+
+\begin{table}[tb]\centering
+\caption{Retrospective original-spectrum controls, with recorded states. Repeat values average two reverse partitions; the final column uses the one held-out-temperature partition. Values are temperature MAEs in $^{\circ}$C.}\label{tab:raw}
+\begin{tabular}{@{}lrr@{}}\toprule
+Calibration & Repeat partitions & Held-out temperatures\\\midrule
+Global linear & 0.860 & 0.695\\
+State offsets, common linear slope & 0.762 & 0.768\\
+State offsets and linear slopes & 0.669 & 0.743\\
+Global forward quadratic & 0.751 & 0.763\\
+State offsets, common quadratic shape & 0.604 & 0.915\\\bottomrule
+\end{tabular}
+\end{table}
+
+The two tests favour different calibration models. Repeat measurements gave the smallest MAE with a shared quadratic and state offsets. For temperatures omitted from calibration, the global line gave the smallest MAE among the five models in table~\ref{tab:raw}.
+
+\section{Matched-architecture augmentation ablation}
+All auxiliary classifier arms use the released 953\,257-parameter ResNet1D architecture. They do not replace the frozen checkpoint used for the main results. Each arm uses seeds 7, 29 and 2026, balanced draws totalling 20\,000 training inputs, batch size 512, and AdamW with learning rate $5\times10^{-4}$ and weight decay $10^{-4}$. Cross-entropy uses label smoothing 0.1. Training runs for at most 100 epochs; the minimum internal validation loss selects the checkpoint. The learning-rate scheduler reduces the rate by a factor 0.5 after five plateau epochs, and early stopping uses patience 15. These matched controls differ from the original frozen-model training protocol and are reported separately.
+
+Four conditions are compared. The raw arm resamples original templates. The noise-only arm adds waveform perturbations and a 5 kHz frequency jitter without temperature translation. The common-shift arm uses $\Delta f=k_g(T^*-T_s)$, with the same jitter. The state-law arm uses $\Delta f=k_iT^*+b_i-D_s$, again with jitter. The latter places the template centre on its fitted state law; the common-shift arm preserves the template's calibration residual. Consequently, this comparison does not isolate only the numerical difference between $k_g$ and $k_i$.
+
+Augmented arms add pointwise Gaussian noise with standard deviation $3\times10^{-4}$ in contrast units, an offset bounded by 2\% of the template maximum absolute signal, and a linear tilt bounded by $5\times10^{-5}$ per point. Target temperatures span $35$--$85\degC$ with a 5 K guard beyond the measured endpoints. Frequency-axis interpolation uses constant endpoint extension. A physically translated template does not represent an independently measured waveform at the target temperature.
+
+\begin{table}[tb]\centering
+\caption{Held-out-temperature augmentation controls. Mean $\pm$ sample standard deviation over three training seeds; the same 45 outer spectra are used for every arm. Seed variability is not a measurement uncertainty.}\label{tab:aug}
+\input{data/table_augmentation.tex}
+\end{table}
+
+At held-out temperatures, both frequency-shift rules improved classification accuracy over resampled original templates (table~\ref{tab:aug}). Across the two repeat splits and three seeds, mean accuracy was $71.43\%$ with original templates and $72.11\%$ with state-law shifts. The corresponding temperature MAEs were $0.818$ and $0.933\degC$. The prediction files give the results for each run.
+
+\section{Relation to the Ouyang calibration}
+Ouyang et al., \textit{Measurement Science and Technology} \textbf{34} (2023) 015102, DOI \href{https://doi.org/10.1088/1361-6501/ac95b6}{10.1088/1361-6501/ac95b6}, studied eleven microwave settings from $-22$ to $-1$ dBm at three temperatures and seven laser settings, approximately 3.5--9.1 mW, at five temperatures with microwave excitation fixed at $-22$ dBm. Their final $D$--$T$ calibration used $-22$ dBm microwave and 6.3 mW laser excitation, with a laser-heating correction. Eighteen temperatures over 298.15--383.15 K, three spectra and three thermal cycles give 162 calibration spectra. Their four-resonance lineshape and reference-thermometer procedure differ from ours.
+
+Their printed relation is
+\begin{equation}
+ D(T)=2.8764+3.279\times10^{-5}T-1.787\times10^{-7}T^2,
+\end{equation}
+where $D$ is in GHz and $T$ is in kelvin. Its derivative is
+\begin{equation}
+ \frac{dD}{dT}=3.279\times10^{-5}-3.574\times10^{-7}T.
+\end{equation}
+The derivative gives local slopes of $-79.13$, $-86.28$ and $-93.43$ kHz K$^{-1}$ at $40$, $60$ and $80\degC$, respectively. We use this temperature-dependent range when comparing the published law with the linear coefficients of the mounted diamond.
+
+For a fair functional-form control, we fit the quadratic coefficients to our own calibration data, using the same doublet centres. A global quadratic gives $0.720\degC$ MAE and a common quadratic with Stage I-dependent offsets gives $0.543\degC$ on the archived pool. The conditional linear readout gives $0.306\degC$. In repeat partitions, however, the common quadratic with state offsets gives a smaller MAE than separate state lines (table~\ref{tab:raw}). The result does not show universal superiority of a linear state model. Direct use of another apparatus's printed coefficients, even if it produces a large error, is not evidence against that calibration method. The full power-heating correction cannot be replayed without the corresponding delivered powers and thermal information.
+
+\section{Archived noise-injection test}
+Figure~\ref{fig:noise} shows how the readouts respond to noise added to the contrast signal. The simulation adds Gaussian noise with standard deviation 0--0.02 in contrast units and uses 15 realisations per spectrum and level. The plotted statistic is the mean, across the archived 110 records, of the per-spectrum standard deviation of predicted temperature. It is not the MAE at each noise level and does not measure absolute accuracy. The neural curves distinguish supplied full, partial and absent excitation priors; they should not be read as a separately validated noisy Stage I classification experiment.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.94\linewidth]{figures/FigureS1.pdf}
+\caption{Monte Carlo noise-injection test. The ordinate is prediction standard deviation, not a metrological uncertainty. Priors for the neural variants are supplied according to the archived protocol. The dotted vertical line, approximately $1.7\times10^{-3}$ in contrast units, is the released noise-reference marker. Large added-noise results depend on the fitting bounds and neural output range and do not demonstrate short-integration temperature accuracy.}\label{fig:noise}
+\end{figure}
+
+At the highest imposed noise levels the double-Lorentzian implementation shows a larger spread in predicted temperature than the learned regressors. The single-Lorentzian estimates have a small spread despite their baseline bias. The fit bounds, treatment of failed fits and prediction ranges differ among implementations. Relating the added noise to a particular integration time would require a separate measurement.
+
+\section{Reproduction and package contents}
+\texttt{code/reproduce.py} loads the supplied original arrays, refits the three nested calibrations, evaluates the frozen classifier and reference regressor, and checks agreement with the cached archived predictions. It performs no training. \texttt{code/make\_figures.py} generates the revised scientific plots in Python and updates the vector labels of the preserved workflow. \texttt{code/build.ps1} compiles the two TeX documents using Tectonic. Auxiliary augmentation runs are supplied as archived prediction tables and protocol records; their stochastic retraining is not required to reproduce the manuscript tables. \texttt{verification} contains numerical and document checks.
+
+
+\FloatBarrier
+\end{document}

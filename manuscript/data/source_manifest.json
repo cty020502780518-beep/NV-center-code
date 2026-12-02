@@ -1,0 +1,4282 @@
+[
+  {
+    "path": "data/raw_spectra_seed104/100%  -5dbm  40℃.xlsx",
+    "filename": "100%  -5dbm  40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 6,
+    "sha256": "62f5d71cccdddee02162b94e7872b3872a32bd578219e12430cd6a887159ad5d",
+    "array_sha256": "3a34f1fd78a1d0240157d8be3bb2187dd1726098a217095c5947fbe5198d03eb",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 09:28:57"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  -5dbm  40℃（2）.xlsx",
+    "filename": "100%  -5dbm  40℃（2）.xlsx",
+    "temperature": 40.0,
+    "power_class": 6,
+    "sha256": "018d960bc9acd9d8705f8b6bd68e317e84f82d3298b07cd548de1164b72a8cc2",
+    "array_sha256": "cfc4d0c6f81443252dff64066ad328f4df0c47d43432d0f5345e359d3f941fe5",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 09:37:34"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  -5dbm  50℃.xlsx",
+    "filename": "100%  -5dbm  50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 6,
+    "sha256": "efc8d66480b5435ae76c627375eb987eb5b179bd731121399a185812912524d0",
+    "array_sha256": "68b30ddea9cdacf0a315fe7cd32b998a022178b0821014ccdbcd64c54b649c65",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 12:55:38"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  -5dbm  50℃（2）.xlsx",
+    "filename": "100%  -5dbm  50℃（2）.xlsx",
+    "temperature": 50.0,
+    "power_class": 6,
+    "sha256": "71900151ad5d95993a9bcf228d3c34c59f3a92ca5cb37d01fac8f492a75a8d38",
+    "array_sha256": "44fc82deff9b4324818123a4a0824763da10333641f627e02bacf5db275bc359",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 13:04:03"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  -5dbm  60℃.xlsx",
+    "filename": "100%  -5dbm  60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 6,
+    "sha256": "732a3ae56198dd1dae7e1e3ebc1a1f1571c089009d25c43c92ac707ecff2e4b1",
+    "array_sha256": "12d2172b28486e372c5cd99290467ba9206449eb26ff3618e7881f35bb9b2622",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 17:03:28"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  -5dbm  60℃（2）.xlsx",
+    "filename": "100%  -5dbm  60℃（2）.xlsx",
+    "temperature": 60.0,
+    "power_class": 6,
+    "sha256": "742a5bf375a397c9ca8c01698caf2eb08b1a45d633b1c0420166f3a73ca7f6a6",
+    "array_sha256": "0c612e890ec08a5451031e28f1fce62b9933d4319bb1916516be99a32aba290e",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 16:46:13"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  -5dbm  70℃ (2).xlsx",
+    "filename": "100%  -5dbm  70℃ (2).xlsx",
+    "temperature": 70.0,
+    "power_class": 6,
+    "sha256": "d25fe5acecd7f63db4bc4a89b7b3dbf1d73ccd7631b9fe893344663f0dd6199b",
+    "array_sha256": "27bad65a2783a96453289635e0728bc8cf8371df58ae5bdd747f4ded503ef90b",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 20:05:01"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  -5dbm  70℃.xlsx",
+    "filename": "100%  -5dbm  70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 6,
+    "sha256": "529510a65216554b0c8947109b25657f06ccbab61e3fa49da5ec5d4cfbd6c642",
+    "array_sha256": "b58925d2be20ad4f482b8b903d2f32a4b864ba73d928116cd268f6ed3c224945",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 19:56:25"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  -5dbm  80℃(2).xlsx",
+    "filename": "100%  -5dbm  80℃(2).xlsx",
+    "temperature": 80.0,
+    "power_class": 6,
+    "sha256": "45bb17e82d9dd2e74215e279a3bc29927efaa4b3de62f1afdf1ba734a6a69b7e",
+    "array_sha256": "356f7c3b8f13546e3e9d3dd6acf3aea9157d3d365b2b5f8daa15e699a74faec2",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 23:22:36"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  -5dbm  80℃.xlsx",
+    "filename": "100%  -5dbm  80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 6,
+    "sha256": "8f936df931be5db7b02972806d32d6f2750445772c93e074d5da1ff4af39393b",
+    "array_sha256": "4c976c288a7f1574b7c089319dfdab6543818114876a4b68c037864b7c85aac9",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 23:13:24"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  0dbm  40℃.xlsx",
+    "filename": "100%  0dbm  40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 7,
+    "sha256": "c7efbe2678912fb4f2df3cc188d7152887ca45de810f631d10deefc29bc7e2cf",
+    "array_sha256": "7711fe51978182cd33df075dbfbb939ee645eb3e71179967b595bb8f42814e39",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 09:46:10"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  0dbm  40℃（2）.xlsx",
+    "filename": "100%  0dbm  40℃（2）.xlsx",
+    "temperature": 40.0,
+    "power_class": 7,
+    "sha256": "b3b351ac763223f191b96df8fed3db2b19e9b47e2c7c452bd7cba2a2a43c676a",
+    "array_sha256": "07c4379297bd690eaef8ef11716136a0f2cdfbcbf73fe05b4742b83c75d8a938",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 09:54:42"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  0dbm  50℃.xlsx",
+    "filename": "100%  0dbm  50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 7,
+    "sha256": "997be56086c532e17370085cddc071e7632bd8ed9b4acb038f05f1865e218426",
+    "array_sha256": "3116ea79aec2804133d5bdf18197840ee254d71fadea743f7d9fd071bf8b7804",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 13:13:45"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  0dbm  50℃（2）.xlsx",
+    "filename": "100%  0dbm  50℃（2）.xlsx",
+    "temperature": 50.0,
+    "power_class": 7,
+    "sha256": "997be56086c532e17370085cddc071e7632bd8ed9b4acb038f05f1865e218426",
+    "array_sha256": "3116ea79aec2804133d5bdf18197840ee254d71fadea743f7d9fd071bf8b7804",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 13:13:45"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  0dbm  53℃.xlsx",
+    "filename": "100%  0dbm  53℃.xlsx",
+    "temperature": 53.0,
+    "power_class": 7,
+    "sha256": "0557cc3f28b3ca5d113cac77203b30a523b7a5ad640919031a43200b787d7b87",
+    "array_sha256": "1d5864119d2f4edbfaf504c9defe1ef4d5e10a24248626269c694ec69378342a",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-16 01:01:55"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  0dbm  60℃ （2）.xlsx",
+    "filename": "100%  0dbm  60℃ （2）.xlsx",
+    "temperature": 60.0,
+    "power_class": 7,
+    "sha256": "fa7754f64dd5d3e071cd2fac74884dbe8370f83b69dc10fcc3e27542d8ad4460",
+    "array_sha256": "c27b7c8b223b5d4a943e4a5f7c4d3329ca0d96765bbc110e4d8855b76fd47fc2",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 17:11:59"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  0dbm  60℃.xlsx",
+    "filename": "100%  0dbm  60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 7,
+    "sha256": "2ed48f138eb9abcd258610094914360773e9c1d17d7512e72a9a1e7921f3073b",
+    "array_sha256": "405ab67b467787cc6c8c2b0ef7b4eef1e37a1eddf3ee22554204469ea692d33f",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 16:54:58"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  0dbm  66℃.xlsx",
+    "filename": "100%  0dbm  66℃.xlsx",
+    "temperature": 66.0,
+    "power_class": 7,
+    "sha256": "b4db869499f5ada44e7e732dfa4aae94c77dc6329daaf32db65ca3232acda125",
+    "array_sha256": "2a7298946fca169589c4f6d6daff89dc0ff3b2e326f8bee392cc37567044926f",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-16 01:17:06"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  0dbm  70℃ (2).xlsx",
+    "filename": "100%  0dbm  70℃ (2).xlsx",
+    "temperature": 70.0,
+    "power_class": 7,
+    "sha256": "41ec6fa9fd795a44c255137e8e3678e239d4fb858f2917754a5bc3d4aaad2c44",
+    "array_sha256": "2ac2b0dff559a23e44ffa824454b92e0b5eae7df8bfb7904464fedfb03bce646",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 20:22:25"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  0dbm  70℃.xlsx",
+    "filename": "100%  0dbm  70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 7,
+    "sha256": "2d4e901d72578cf721453ade7194bcf7374ac2eafa8af123146d89ae76a3b0fb",
+    "array_sha256": "e6146f3d6403dad98a9b634a205816999aca7da132a0262b1ced2bf6e04a224a",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 20:13:49"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  0dbm  80℃.xlsx",
+    "filename": "100%  0dbm  80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 7,
+    "sha256": "cf64f72a66c4eef65aeb403256c9363c54e9ec91e32fddc77ed81cd9af267ffb",
+    "array_sha256": "bd3174135ba2e062f1c59dd9ab80d74d068b543b106546a1f212a140ab484320",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 23:31:09"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  0dbm  80℃（2）.xlsx",
+    "filename": "100%  0dbm  80℃（2）.xlsx",
+    "temperature": 80.0,
+    "power_class": 7,
+    "sha256": "b50dfda7c255656fa1771c49e417849415246cfc57272a7ef6f9b708c0a1d087",
+    "array_sha256": "e1e6fe7ca036ecc618b4f10cce72be2116f691075487c8d62c20ec5d66537402",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 23:39:45"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  5dbm  40℃.xlsx",
+    "filename": "100%  5dbm  40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 8,
+    "sha256": "fe76a2a2462e88c83795f93244030412c3a8a404b988b065d803250f0a7dd487",
+    "array_sha256": "d05604986807450c5d733d3d99bbd3cef0d2f3211de39e3cbc89372851689a06",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 10:03:15"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  5dbm  40℃（2）.xlsx",
+    "filename": "100%  5dbm  40℃（2）.xlsx",
+    "temperature": 40.0,
+    "power_class": 8,
+    "sha256": "9fdc17461fc7744daeb01d53df2c14efef9bb99cb7d82a753a50fadf9a15943b",
+    "array_sha256": "f19b64a71812150e50e65255a4537b082056a65379168592fa51bac2c6a45e2c",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 10:11:44"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  5dbm  50℃.xlsx",
+    "filename": "100%  5dbm  50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 8,
+    "sha256": "5940c1c5bb71ae8aeaa7b1dbd8b1ea1d32e19edaf4d454228244fe296b55229e",
+    "array_sha256": "70fef837e8ddde93f7d1456dd70bc0475fc9b20c75028a3503ad18d7d4da636c",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 13:34:07"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  5dbm  50℃（2）.xlsx",
+    "filename": "100%  5dbm  50℃（2）.xlsx",
+    "temperature": 50.0,
+    "power_class": 8,
+    "sha256": "0cf6c14c4cc59031f685d97119a85fb4cdecd5545b99b5d39c1ddf23c06e5eb2",
+    "array_sha256": "091d637518f2bccd8f2cca1851b6923dae8b082d1794eaa19976bfa2d183b3d2",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 13:46:18"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  5dbm  60℃  （2）.xlsx",
+    "filename": "100%  5dbm  60℃  （2）.xlsx",
+    "temperature": 60.0,
+    "power_class": 8,
+    "sha256": "63a8618a11c2a481c090ec643d3aca30c95a8a23e7d5a2ab2b42fd665fcc6dda",
+    "array_sha256": "75e6ed2116e6ce81220900ed268026fda11def2ea98fdeed05edffb0ecd6a718",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 17:29:21"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  5dbm  60℃.xlsx",
+    "filename": "100%  5dbm  60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 8,
+    "sha256": "6e3aee797d7ddc6c60a96153f843bd8f70347f19847a0a2cb7b8414fa38f8779",
+    "array_sha256": "2cb3dcd6b803f32bd1feed2c45d87ddc0a2341bfa169156df20d3d66b59b9844",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 17:20:51"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  5dbm  70℃ (2).xlsx",
+    "filename": "100%  5dbm  70℃ (2).xlsx",
+    "temperature": 70.0,
+    "power_class": 8,
+    "sha256": "365ea5f9487fe3f0ef6af8986fa7c826cdff725f619be68ab297c4caee2d8161",
+    "array_sha256": "9e4fe31d246799e16629b208f5e8c22d928141424d6c37c0065f89bdd15146c3",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 20:39:55"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  5dbm  70℃.xlsx",
+    "filename": "100%  5dbm  70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 8,
+    "sha256": "09dbb56b9145dab0de0a38be140b787f762f080eaafdad0c04fe201eba4907e7",
+    "array_sha256": "d2274545963e92d0e8d82f69bb4c4be3c0cc1cb0c34ef455dff472e0c5274a30",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 20:31:25"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  5dbm  80℃.xlsx",
+    "filename": "100%  5dbm  80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 8,
+    "sha256": "9c7401e20c00dd97a50473a041b6856af4e8de249541ea51a487108c49cb4237",
+    "array_sha256": "3b7fb38010c9702cabb3257980741644e98e9c77d1b852d02add8a82ce6b3285",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 23:57:57"
+  },
+  {
+    "path": "data/raw_spectra_seed104/100%  5dbm  80℃（2）.xlsx",
+    "filename": "100%  5dbm  80℃（2）.xlsx",
+    "temperature": 80.0,
+    "power_class": 8,
+    "sha256": "2886f8a19ba48126b2a833488b73a44e06c925b6fe019263e093ae81a9919041",
+    "array_sha256": "30db80b079327df99fd334a353c64c8fd4b2bbbef874b2691898596f6529d5ed",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-16 00:06:24"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  -5dbm  40℃ （2）.xlsx",
+    "filename": "20%  -5dbm  40℃ （2）.xlsx",
+    "temperature": 40.0,
+    "power_class": 0,
+    "sha256": "756cd348eb4ccc8619dd7dbb68c6b1998696e5f891db5f19af938b375b7a2ac9",
+    "array_sha256": "a4495dace705d690b2c6d38657b8ab68044327d3027665b5fb24cb594c9df5a4",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 08:43:33"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  -5dbm  40℃.xlsx",
+    "filename": "20%  -5dbm  40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 0,
+    "sha256": "c229e85a04b5ecada9c27f771a1f9d770c3baba3faf7363522746a03e95c9da5",
+    "array_sha256": "6b1d86b912dbc2d762d0b892cc94eacf7e74345cd8a92bf5514e17ca874f5e9a",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 08:35:04"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  -5dbm  50℃.xlsx",
+    "filename": "20%  -5dbm  50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 0,
+    "sha256": "8852f5d54da1292304ddff3a10b81940fe24b92f5760831fa6c8135c3e69d4ab",
+    "array_sha256": "8bf3ddd834ad07872335c1abf93e0d9e1d1ea685c283c0af71265af220a8ff89",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 11:03:36"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  -5dbm  50℃（2）.xlsx",
+    "filename": "20%  -5dbm  50℃（2）.xlsx",
+    "temperature": 50.0,
+    "power_class": 0,
+    "sha256": "3b825b2d675438d633ee93f74ed532cdcadd322d94ea38acc6fb9b088ece03c7",
+    "array_sha256": "40c390d16a5dc141e1f093160773a1faa0cf39ddd73a365290c47e04a17799ca",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 11:12:19"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  -5dbm  60℃.xlsx",
+    "filename": "20%  -5dbm  60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 0,
+    "sha256": "f06f59cba2e1bd1a14085cf6dbfdb62db5a380541411be95447754219affeb2f",
+    "array_sha256": "9061842e1bb2c542b9fbbc996f9dc849125aac97ef653447673bc56e8af8195a",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 14:38:43"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  -5dbm  60℃（2）.xlsx",
+    "filename": "20%  -5dbm  60℃（2）.xlsx",
+    "temperature": 60.0,
+    "power_class": 0,
+    "sha256": "bf08ddaec09f52908120314f4f9aa5ea6ec44d6b39330846d1696ce97999f305",
+    "array_sha256": "2750dd80a016aeb39551a92a5b0419763ebd7b9bfd4a59ab576f4124f53b792f",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 14:47:41"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  -5dbm  60℃（3）.xlsx",
+    "filename": "20%  -5dbm  60℃（3）.xlsx",
+    "temperature": 60.0,
+    "power_class": 0,
+    "sha256": "46371085bc2b69e7d743207bdbb257fe046d42501f3514ab17077d6b91fd12c1",
+    "array_sha256": "0d45d77e375d6f574b394b5eb97b8098b33bf273b02af4f71599124e7f48cd0c",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 15:02:25"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  -5dbm  70℃ (2).xlsx",
+    "filename": "20%  -5dbm  70℃ (2).xlsx",
+    "temperature": 70.0,
+    "power_class": 0,
+    "sha256": "75fc22692506191fc5dec1f40584b341cc9bd77182fb3c3a513052239cb7ab52",
+    "array_sha256": "8bdefd128daa53b32d38fe0c845af0b54b19e424dedfd7b3a9fe323d36a6ce65",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 18:13:31"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  -5dbm  70℃.xlsx",
+    "filename": "20%  -5dbm  70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 0,
+    "sha256": "966501a82c190b613ce7c68e4a7d550fd727d9a9d31cbd8943aab77b87e85165",
+    "array_sha256": "5f805acf371fcbc8e73398d499041a1e755db2dc700a8827c50c39bc88f99d2a",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 18:05:03"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  -5dbm  80℃(2).xlsx",
+    "filename": "20%  -5dbm  80℃(2).xlsx",
+    "temperature": 80.0,
+    "power_class": 0,
+    "sha256": "613a997f4ee5163df3a48000eb94e223ad77fbe62bbd5100396c915f871b562f",
+    "array_sha256": "ce5d5ce74c1cf5b6fe2b64a660c685811dcb4d13a026c4b881acd5544499cca3",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 21:27:00"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  -5dbm  80℃.xlsx",
+    "filename": "20%  -5dbm  80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 0,
+    "sha256": "9960df29a2494756795424d31cdfcf6dbf3eb232e66d5f0acb9273d4fde0378b",
+    "array_sha256": "082c2d70940b436e4f8448acf8bf94598e4b437309b18be95c4300f5afe1063a",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 21:17:04"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  0dbm  40℃ （2）.xlsx",
+    "filename": "20%  0dbm  40℃ （2）.xlsx",
+    "temperature": 40.0,
+    "power_class": 1,
+    "sha256": "c81da7d53a870740756b4acced3eaf2300ed8aec7c6b68e23e679bbbd219da5c",
+    "array_sha256": "603e3d41bce1ff12c530d4d747ac0777e2dd19705d556ce4025de371a38fa976",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 09:02:46"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  0dbm  40℃.xlsx",
+    "filename": "20%  0dbm  40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 1,
+    "sha256": "23e21ad76e5d173558cc93aec89241138df8fc4aa385e009fbe5af61275fb4aa",
+    "array_sha256": "fba127bd0eebf85bfc46286b941f93351596eb4c0178420251da50653782e9dc",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 08:52:03"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  0dbm  50℃.xlsx",
+    "filename": "20%  0dbm  50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 1,
+    "sha256": "7b84de0a6c9ff82a86be1f542b1b32c9a09e3d54bd0ddb3e0c3bfe9eaf7292a0",
+    "array_sha256": "4621385e804b48bb641d0fac8647a5b356adb8642f8944b8facf458bc2eaaefa",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 11:21:22"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  0dbm  50℃（2）.xlsx",
+    "filename": "20%  0dbm  50℃（2）.xlsx",
+    "temperature": 50.0,
+    "power_class": 1,
+    "sha256": "3c525708a81f1c8a5617646a504bbf3aefebe8943b3afb40ebea0972107b694c",
+    "array_sha256": "88e7cb01b5bebbe0e6de911313a5ed276a2c98fb9461725f2bd452ae9d7b93e6",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 11:29:59"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  0dbm  60℃.xlsx",
+    "filename": "20%  0dbm  60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 1,
+    "sha256": "ac58bac5bab85ee3eadf97cc4197a589beab76fd36289c75dee0fcdac15d0029",
+    "array_sha256": "62441c9787d1af4c3f9d34c7725580d3cbbefb5f195e1820bb81ed4f0b1654ef",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 15:11:00"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  0dbm  60℃（2）.xlsx",
+    "filename": "20%  0dbm  60℃（2）.xlsx",
+    "temperature": 60.0,
+    "power_class": 1,
+    "sha256": "3fe2ee918d375f34dd668f58ad7f12126be98a93959c4854372f5ae3e8c4aae5",
+    "array_sha256": "3c3c551303ee3074dc317ece95beb729bc3d489c693f29a906c8934422a28d24",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 15:19:52"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  0dbm  70℃ (2).xlsx",
+    "filename": "20%  0dbm  70℃ (2).xlsx",
+    "temperature": 70.0,
+    "power_class": 1,
+    "sha256": "f0f191a3c2945c93c839c1b643d4dd2629279c351c40f5f2091ba0fee3f42c88",
+    "array_sha256": "185057d0e718e2b433ba24aa930b416470862454f6816e104cbc1c0f9d862c22",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 18:36:26"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  0dbm  70℃.xlsx",
+    "filename": "20%  0dbm  70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 1,
+    "sha256": "1b8a1c5676df72b829a9f3722ac69e1533eeb20679cddba8b1680b9101721b86",
+    "array_sha256": "1def2446d4d86d932fcf0bc1c09af57e3f16878483c05e7573521de32ff2f912",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 18:22:30"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  0dbm  80℃(2).xlsx",
+    "filename": "20%  0dbm  80℃(2).xlsx",
+    "temperature": 80.0,
+    "power_class": 1,
+    "sha256": "129ba38537592613320f338077fb34a76c7312eb9b26a315c3ab328e2e9776f5",
+    "array_sha256": "33d2081f08980d558473b1fb9286d03d3598766f97d11348577900e0f6751c82",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 21:44:13"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  0dbm  80℃.xlsx",
+    "filename": "20%  0dbm  80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 1,
+    "sha256": "0ffd7d335b7a36c6b05f7e38a523bea37725e2bfb550b4f540be086f2a014098",
+    "array_sha256": "57083ab8077915812fe1d98e255d5f4b1ccf05ebc638dac334cc994b693b1690",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 21:35:46"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  5dbm  40℃ （2）.xlsx",
+    "filename": "20%  5dbm  40℃ （2）.xlsx",
+    "temperature": 40.0,
+    "power_class": 2,
+    "sha256": "50c35b91ca60170aa6cec76f90c176925f631d849c401b57b18cb815ca98feb7",
+    "array_sha256": "26fbe336ba801ecc3c8d53c1d06bba615d1566cacef78feef8a5998020d70148",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 09:19:57"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  5dbm  40℃.xlsx",
+    "filename": "20%  5dbm  40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 2,
+    "sha256": "927991e52f139075efea181cf023de5f94ea120edd23d17640beb858569e07a0",
+    "array_sha256": "90f74fdad061d781385dfacf457b8128276ac0aae3b08d20795b6e7eb1f1480a",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 09:11:14"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  5dbm  50℃.xlsx",
+    "filename": "20%  5dbm  50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 2,
+    "sha256": "de194e2b0c41ead2ef6b8942773d9c7bb7aced91efe89752dc31c2c23193b9d5",
+    "array_sha256": "5125eeb2cde9521ad3f8d896cdb7b72f3e8041a52950f0794e2c25cf61a71d87",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 11:38:33"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  5dbm  50℃（2）.xlsx",
+    "filename": "20%  5dbm  50℃（2）.xlsx",
+    "temperature": 50.0,
+    "power_class": 2,
+    "sha256": "c6aaa230b6d10672192e1b30986cbdbc3ab709f620282a8e86ab6eddcc4ea979",
+    "array_sha256": "670445cc62f295d0299f91f4b21a8cf71647ddc55eee94c5fe3968b7e8239d7b",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 11:48:44"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  5dbm  60℃.xlsx",
+    "filename": "20%  5dbm  60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 2,
+    "sha256": "212fb36d06eb4f0f60a00fd837099e3456c38b440247a1646181203cc27d59f1",
+    "array_sha256": "408ed69986d523dd33f44ef16cf640d241c231e1e1afcd72f32182fe4ca4e1fa",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 15:28:31"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  5dbm  60℃（2）.xlsx",
+    "filename": "20%  5dbm  60℃（2）.xlsx",
+    "temperature": 60.0,
+    "power_class": 2,
+    "sha256": "c98889927949297fc7478ec3d4e201c94ad10641675498bfc48fece806e4579a",
+    "array_sha256": "ea85be55dbc5d7936a8642399c884a49f51398bc49687b9a4bc3e05b13347644",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 15:36:59"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  5dbm  70℃ (2).xlsx",
+    "filename": "20%  5dbm  70℃ (2).xlsx",
+    "temperature": 70.0,
+    "power_class": 2,
+    "sha256": "9152cc8e7bdc436e89cfd7a94633949e448084f6f2f214a4335d68cfbca6aabe",
+    "array_sha256": "7ceeedda1990cb0ee70459d271465d8c653b8525c16236ae47d62a283b9c7925",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 18:54:37"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  5dbm  70℃.xlsx",
+    "filename": "20%  5dbm  70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 2,
+    "sha256": "bd33cb7aba77cfb13f32c6dc65a35b9d36aa48f512b617616e4de64cfdaaf83e",
+    "array_sha256": "e221fd0cb4da6703ef6939a5026a311424e7ec682ad0882657f4f20f82efae0e",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 18:45:29"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  5dbm  80℃(2).xlsx",
+    "filename": "20%  5dbm  80℃(2).xlsx",
+    "temperature": 80.0,
+    "power_class": 2,
+    "sha256": "58160f6945a00b460801dfdbd397ca6737a7d57ed9bd2a7241a696f9086b5c33",
+    "array_sha256": "c38ff1325b02affa74ad7470c8df342485f09c151b824168f43e8cce808ea741",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 22:01:19"
+  },
+  {
+    "path": "data/raw_spectra_seed104/20%  5dbm  80℃.xlsx",
+    "filename": "20%  5dbm  80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 2,
+    "sha256": "56d60985b62fdd4e7825208323e45d8e7c7d8e79ce93baf05eec57d789c58095",
+    "array_sha256": "109e933d15e2eaa926f45975730b031a207ae56f148cac60b69efc8a89734396",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 22:10:07"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  -5dbm  40℃ （2）.xlsx",
+    "filename": "50%  -5dbm  40℃ （2）.xlsx",
+    "temperature": 40.0,
+    "power_class": 3,
+    "sha256": "400db50bc8e5f9f09ae72971b429a23c1347a39a67818f48fa1b314f15823ebe",
+    "array_sha256": "a0b38c631a8da84769820ede9849b4b2daf2f727f6ede71399a6023c895c0203",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 08:26:22"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  -5dbm  40℃.xlsx",
+    "filename": "50%  -5dbm  40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 3,
+    "sha256": "7c2ae741c8979b87af0ce8d962170e2ee2915bbc40c1a4d4fdccc5dd8053d41a",
+    "array_sha256": "7331c65287733e1b6ecb1dea8071910fdfcba61b386da3f31b919f793ce4eb48",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 08:17:56"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  -5dbm  50℃.xlsx",
+    "filename": "50%  -5dbm  50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 3,
+    "sha256": "e8ae2355367ff4e0ba085375b728b2fb639f35f6e10bb6606710f3f5f9e7b1aa",
+    "array_sha256": "8348f35706a95f479e408b278a5f7f356a30617e54a8c58fca8cfd98ee96a163",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 11:57:52"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  -5dbm  50℃（2）.xlsx",
+    "filename": "50%  -5dbm  50℃（2）.xlsx",
+    "temperature": 50.0,
+    "power_class": 3,
+    "sha256": "3674c587188adb4fc89159de29d7203a855aa03ce2cd1e3fa50410bfe817faa5",
+    "array_sha256": "f4ae78747989099306b75bd4c459afad7d7c4702b0dbf1b075b3a42f0ecfc5ca",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 12:06:27"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  -5dbm  60℃.xlsx",
+    "filename": "50%  -5dbm  60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 3,
+    "sha256": "901d600ff7f742e4f91c07c82340677042ae483410c260a56860a109f799fb82",
+    "array_sha256": "81cea541185570650e44617a5dca03af771d9d7c78081ec245d1eb5faea30c39",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 15:45:43"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  -5dbm  60℃（2）.xlsx",
+    "filename": "50%  -5dbm  60℃（2）.xlsx",
+    "temperature": 60.0,
+    "power_class": 3,
+    "sha256": "4023f89c54de840e4bef198ffb636d1d4a2c6592bc38803737cc580769ac76fa",
+    "array_sha256": "9244ee6b713e72f9e528cb7ebe274c35e6c76e6635190849ee108c4728cf0d76",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 15:54:12"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  -5dbm  70℃ (2).xlsx",
+    "filename": "50%  -5dbm  70℃ (2).xlsx",
+    "temperature": 70.0,
+    "power_class": 3,
+    "sha256": "bb52b72c14965739e8d4172bc0a2ac851d5a7b8254849378ab3066a898b243fb",
+    "array_sha256": "17b4fc9c01b2a0c3de5be0dc68e69b89cc593db7806ce84a7aa888aa2b72d5b4",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 19:11:58"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  -5dbm  70℃.xlsx",
+    "filename": "50%  -5dbm  70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 3,
+    "sha256": "74baa9db19869e8c5a413688d3899119da914bde54b2eb0b5d78ea6b51e1306d",
+    "array_sha256": "275484a93dd707448fc0b8976d0a45adc816ac425b4c344dc6a36168aa23fea3",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 19:03:24"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  -5dbm  80℃(2).xlsx",
+    "filename": "50%  -5dbm  80℃(2).xlsx",
+    "temperature": 80.0,
+    "power_class": 3,
+    "sha256": "ec4c5d8fa82c1b6be6c2c7a28a9f8863289cfa405ef364e703cca904d4eae077",
+    "array_sha256": "7da1b1ebcb916738952bed063904a2427eb8d5d158d07d4e87161df78c324dc2",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 22:30:22"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  -5dbm  80℃.xlsx",
+    "filename": "50%  -5dbm  80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 3,
+    "sha256": "1af058ebea875af5bdbf4e008ef4409629fde70509cb55510de7eb82a9c2d6fe",
+    "array_sha256": "cd1c5de33f95dd8fafb8dd259577382bbcdd9bcaa1a1092db6805c2796aa9b36",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 22:19:59"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  40℃ （2）.xlsx",
+    "filename": "50%  0dbm  40℃ （2）.xlsx",
+    "temperature": 40.0,
+    "power_class": 4,
+    "sha256": "7a0f01928bee313d9f6a4f3a847c2035e1e4ed733dd47f87c755117ca342b244",
+    "array_sha256": "db56e6a1d3c48022d24c6a02acf14a800a2992f30b0131b489fcca5535fb9758",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 07:52:41"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  40℃.xlsx",
+    "filename": "50%  0dbm  40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 4,
+    "sha256": "a18b342b13c74fa77f32afe33883ba908169bd943c93ee523dda22fd5486aa08",
+    "array_sha256": "8ee39b585b5db3dc2593c4729e60bc96a4834f865e340abd73a219223d19f9d2",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 07:44:06"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  42℃.xlsx",
+    "filename": "50%  0dbm  42℃.xlsx",
+    "temperature": 42.0,
+    "power_class": 4,
+    "sha256": "f9e06f18603e2858d937f601070ef77ecf7e051ccc5f7e6efd2ef78027e059de",
+    "array_sha256": "93e45a85a0287380c828146e8760e88af4169150ae735ea1c1806c12480633f7",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-16 00:48:13"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  45℃.xlsx",
+    "filename": "50%  0dbm  45℃.xlsx",
+    "temperature": 45.0,
+    "power_class": 4,
+    "sha256": "cc6d9eb4bd92ba8281ba5935c78224cee41503654f6e3891fe4ad55c4ebaa246",
+    "array_sha256": "e0d2a28e771ff3f9f301a378377701badbe9cfddd12c53cc279ef02e81fca70e",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 10:35:55"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  45℃（2）.xlsx",
+    "filename": "50%  0dbm  45℃（2）.xlsx",
+    "temperature": 45.0,
+    "power_class": 4,
+    "sha256": "cc6d62fdaf2ced154e7b247cee1eb5259bd3b0db23c2c1fa35ae2344a734ba2f",
+    "array_sha256": "2495aa7eb45ddb89eacf1714f7edcbec9175ddd06f3b6eef3e05d3a00980b371",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 10:45:54"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  48℃.xlsx",
+    "filename": "50%  0dbm  48℃.xlsx",
+    "temperature": 48.0,
+    "power_class": 4,
+    "sha256": "36405b4385e36bafad7842ddf58b3244b287a1f93eee265c9a2f11ba0f8ac729",
+    "array_sha256": "1e236cbf1dc8513302b135b6efa7d93fdacb5167218dd0e677a7818d77e6fba9",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-16 00:35:13"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  50℃.xlsx",
+    "filename": "50%  0dbm  50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 4,
+    "sha256": "fc49ed22e2540a3c0b4c14fc82a5db6fd106f3847cbffa04e5a264aa551fcd63",
+    "array_sha256": "33eddb0ffc35f1f260d4f8490598e8c50ed1c8c2b1bf36f8d2c8fc18e48bf471",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 12:15:29"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  50℃（2）.xlsx",
+    "filename": "50%  0dbm  50℃（2）.xlsx",
+    "temperature": 50.0,
+    "power_class": 4,
+    "sha256": "c8f746d387381040c7bcd6ff654b9e25dabd7d6d79ad2d54a76b86f2720031f8",
+    "array_sha256": "6147b601c47c192f12f99d7a8b7a6a3c9019152d46a8fa7248415a0aa62bc15e",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 12:25:42"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  55℃.xlsx",
+    "filename": "50%  0dbm  55℃.xlsx",
+    "temperature": 55.0,
+    "power_class": 4,
+    "sha256": "45adb20352748480257abf110e8350ef79222eb41187f022ac190b3f11a391af",
+    "array_sha256": "62e54fc371632e65fdc9647d4929e93819d189642500a0cd436dbb491019311d",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 14:25:56"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  55℃（2）.xlsx",
+    "filename": "50%  0dbm  55℃（2）.xlsx",
+    "temperature": 55.0,
+    "power_class": 4,
+    "sha256": "fea9211a384b420d3fa5d43a71580469e1f8fdd4df838c76b1326a91ff6c2bb2",
+    "array_sha256": "c071a1fd8308c37159d8e4ea42e2ac608d75c6b5b8b5528f799cb5c351dc3655",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 14:17:18"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  60℃.xlsx",
+    "filename": "50%  0dbm  60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 4,
+    "sha256": "06de29c9698e0729b0fe1a673797f614c4f82c901f99a2cd9c42a5ca6eb941ff",
+    "array_sha256": "0a5d8415205cd7299bf7ed3941a7a7003c4b2f031b911928f6f25966a6652b99",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 16:02:47"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  60℃（2）.xlsx",
+    "filename": "50%  0dbm  60℃（2）.xlsx",
+    "temperature": 60.0,
+    "power_class": 4,
+    "sha256": "e2b60432f0e1014d4f27c7bbb38fd134df41a85906502fdb372783908f8a9644",
+    "array_sha256": "5ae3d7451f6b93ace7f67254bc0be3f8e43c4632ffd5f869089ee210b2ed3769",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 16:11:19"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  65℃ (2).xlsx",
+    "filename": "50%  0dbm  65℃ (2).xlsx",
+    "temperature": 65.0,
+    "power_class": 4,
+    "sha256": "ae29a9e25316a38a227081243e5c509395baa2af5cc7066567fecf717fb1a159",
+    "array_sha256": "f9a9612fb383a1814eecb83cd6020686e52a9955232608972769512276fc5e79",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 17:49:55"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  65℃.xlsx",
+    "filename": "50%  0dbm  65℃.xlsx",
+    "temperature": 65.0,
+    "power_class": 4,
+    "sha256": "478c3fea22d20409ac51f7a90223dd752dffabab36ad890c46077c502eb7942e",
+    "array_sha256": "3454445bc2d0e3452cdb5349d3642e0d9b52a8f56ac46bb5963445a72d89f6d6",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 17:41:19"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  68℃.xlsx",
+    "filename": "50%  0dbm  68℃.xlsx",
+    "temperature": 68.0,
+    "power_class": 4,
+    "sha256": "e116368f8e5246b4d15822948a56c924898a8dcc34ff47379f05902ec086d288",
+    "array_sha256": "0e2225498cd53c118aebb493350447b8257df994debbdd119844856c5a1d1342",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-16 00:20:46"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  70℃ (2).xlsx",
+    "filename": "50%  0dbm  70℃ (2).xlsx",
+    "temperature": 70.0,
+    "power_class": 4,
+    "sha256": "25169bd093b6e6ebe0f069b3edf2b26800791d1a8a43fd228621b42e177efb10",
+    "array_sha256": "62966cac9bd818a8f3dd832bbd3b1d72cf05f5911c6c948c9c67982a8b073990",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 19:30:19"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  70℃.xlsx",
+    "filename": "50%  0dbm  70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 4,
+    "sha256": "ed8b803676418ff5ad0ab417e840ea5eeafd0bf33b3aa1357d228f7cf3dbaea5",
+    "array_sha256": "d7792b54c80698109bf1d62e5f394c8c0944cae4c8127a52ac159e0653a74ef7",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 19:20:24"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  75℃ (2).xlsx",
+    "filename": "50%  0dbm  75℃ (2).xlsx",
+    "temperature": 75.0,
+    "power_class": 4,
+    "sha256": "085a8e0b3d402eb203e0d2574ba1e0509399d9ae31941b7d5345e179a86d3af6",
+    "array_sha256": "42a128ffe766af556eeefd78a95650f82c2f56220822bc825f465c38abf6fcdf",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 21:04:33"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  75℃.xlsx",
+    "filename": "50%  0dbm  75℃.xlsx",
+    "temperature": 75.0,
+    "power_class": 4,
+    "sha256": "75d4623606b5c8230e876c19cb9b45a39d54ad1e8732c1dc929708c46cd30fee",
+    "array_sha256": "776c85adbf19cddc820143500bc4583a21f07c5d74e83e21a7f8ae972728d604",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 20:53:50"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  80℃(2).xlsx",
+    "filename": "50%  0dbm  80℃(2).xlsx",
+    "temperature": 80.0,
+    "power_class": 4,
+    "sha256": "d18eaba9657d51e1407d56196383929ef50e3b45085c2fcc81fa963cb85a3fbf",
+    "array_sha256": "feda0ef49a9d5cb997e7b011c6191dff38173abaf9c1ea01e29a1509d7945e1b",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 22:47:44"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  0dbm  80℃.xlsx",
+    "filename": "50%  0dbm  80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 4,
+    "sha256": "9aee1c9366fede5248c46fc2128bf8ea2037ca2c59b90258672a6d63c4e182c8",
+    "array_sha256": "b9a6b2d3baaf4a48dac9df485dd1cd3036396a110d39b1b908cf013052c0f025",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 22:38:56"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  5dbm  40℃ （2）.xlsx",
+    "filename": "50%  5dbm  40℃ （2）.xlsx",
+    "temperature": 40.0,
+    "power_class": 5,
+    "sha256": "81fdcdf35b1c16666cc8f9931a60cea500ee7a451e3353aa9992c94e9f5577cd",
+    "array_sha256": "e747bef068fa9589d762dd6de157e2f961b901766a3efb2f7110592aa57289a4",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 08:09:31"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  5dbm  40℃.xlsx",
+    "filename": "50%  5dbm  40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 5,
+    "sha256": "428985e5b9f87e793b28e69515f3c5d06680e2aca21412d8b9d38f74dbf1f198",
+    "array_sha256": "b776f19cd3a5201329227094d8e24c0191ceabeffffd75a8cdb859dd149c80d8",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 08:01:06"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  5dbm  50℃.xlsx",
+    "filename": "50%  5dbm  50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 5,
+    "sha256": "86087205a444f28335768b449709c699a214e376e4408e9c6e14a4086a75e109",
+    "array_sha256": "e58bb25cbc834f40c97fc59f5b34e0f139fcb8f3614733c2e8e84ae30e0b14aa",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 12:34:13"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  5dbm  50℃（2）.xlsx",
+    "filename": "50%  5dbm  50℃（2）.xlsx",
+    "temperature": 50.0,
+    "power_class": 5,
+    "sha256": "d5722417caaa1e2e47366cb659dbb892ea5e9655fb28e7c885974541d9125288",
+    "array_sha256": "54146605e42a0da3d054540200b90edf1c476d2eecc8f008ed00d4fb10be0fde",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 12:46:52"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  5dbm  60℃.xlsx",
+    "filename": "50%  5dbm  60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 5,
+    "sha256": "56c53b6c53795c80950cee2d939c2e299026bd0c9807712d386c2432f6b31f1a",
+    "array_sha256": "e11a449b0e4dc040d6e63c7b84bae3b9296fbb3d663b620008231dcd135ed81c",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 16:19:55"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  5dbm  60℃（2）.xlsx",
+    "filename": "50%  5dbm  60℃（2）.xlsx",
+    "temperature": 60.0,
+    "power_class": 5,
+    "sha256": "8b8cc07990f0dc26768c2257f24c35f9ab3020063395f1168927cebe095ae044",
+    "array_sha256": "fc8371bd7c3819fdfac3db5a774a2e4f690a4e7c14444d865b4bdc36f87c6390",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 16:28:34"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  5dbm  70℃ (2).xlsx",
+    "filename": "50%  5dbm  70℃ (2).xlsx",
+    "temperature": 70.0,
+    "power_class": 5,
+    "sha256": "e96b07d2047d43df0a4ae542d24d5c3b992f669d87ec18cb1dbffe54151b4856",
+    "array_sha256": "8df38cfd2fa323ea0d03d15a35a6576035e2c0f8a3d2209ad3c4a162111ed2fd",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 19:47:46"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  5dbm  70℃.xlsx",
+    "filename": "50%  5dbm  70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 5,
+    "sha256": "541363acb2175b640994d2638f28751b087318e3dee1800021f426be08613e76",
+    "array_sha256": "9ac81687e9ae4ba4dbef40e6518f2b5d3e254d3573bbe46fc8ce0b0e83ad386b",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 19:39:11"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  5dbm  80℃(2).xlsx",
+    "filename": "50%  5dbm  80℃(2).xlsx",
+    "temperature": 80.0,
+    "power_class": 5,
+    "sha256": "db51f6ba7e0888b7b266b9ce5eb372315c995266e6ed7c0cc351582056d1697d",
+    "array_sha256": "418550de265674e862a838b2e41d55ba3f65ff42a1d99a897cf4edda64716104",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 23:04:49"
+  },
+  {
+    "path": "data/raw_spectra_seed104/50%  5dbm  80℃.xlsx",
+    "filename": "50%  5dbm  80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 5,
+    "sha256": "6c0e5984007a750c0c7097569e5c3bae09b46cbe6b03f8f5b4f69d9b8b38ca9f",
+    "array_sha256": "0ae441eef508cf04593545d4e302df7571064dd7a296b78e42513bdcde17c67d",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 22:56:13"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100%  0dbm  53℃.xlsx",
+    "filename": "100%  0dbm  53℃.xlsx",
+    "temperature": 53.0,
+    "power_class": 7,
+    "sha256": "0557cc3f28b3ca5d113cac77203b30a523b7a5ad640919031a43200b787d7b87",
+    "array_sha256": "1d5864119d2f4edbfaf504c9defe1ef4d5e10a24248626269c694ec69378342a",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-16 01:01:55"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100%  0dbm  66℃.xlsx",
+    "filename": "100%  0dbm  66℃.xlsx",
+    "temperature": 66.0,
+    "power_class": 7,
+    "sha256": "b4db869499f5ada44e7e732dfa4aae94c77dc6329daaf32db65ca3232acda125",
+    "array_sha256": "2a7298946fca169589c4f6d6daff89dc0ff3b2e326f8bee392cc37567044926f",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-16 01:17:06"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100%  0dbm  70℃.xlsx",
+    "filename": "100%  0dbm  70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 7,
+    "sha256": "2d4e901d72578cf721453ade7194bcf7374ac2eafa8af123146d89ae76a3b0fb",
+    "array_sha256": "e6146f3d6403dad98a9b634a205816999aca7da132a0262b1ced2bf6e04a224a",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 20:13:49"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100%  5dbm  70℃.xlsx",
+    "filename": "100%  5dbm  70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 8,
+    "sha256": "09dbb56b9145dab0de0a38be140b787f762f080eaafdad0c04fe201eba4907e7",
+    "array_sha256": "d2274545963e92d0e8d82f69bb4c4be3c0cc1cb0c34ef455dff472e0c5274a30",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 20:31:25"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% -5dbm 40℃.xlsx",
+    "filename": "100% -5dbm 40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 6,
+    "sha256": "e08b7e153d8142806ae5e5c4c5883d8339495d8051f8f162cafff42d30dde951",
+    "array_sha256": "9fc1e4ea327b995027c9da4e9275ba7e9e1bb1608a9dffa81f8da58004c22e7d",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% -5dbm 45℃.xlsx",
+    "filename": "100% -5dbm 45℃.xlsx",
+    "temperature": 45.0,
+    "power_class": 6,
+    "sha256": "51dd6db7b87ebf9eda73ce0514fb287eaf5434c6c318ab962d4889eef06fe805",
+    "array_sha256": "bf04a64a9a56b68a0ccf2a22b13634cb9bfe1d07ab314e7023440cee02da059d",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% -5dbm 50℃.xlsx",
+    "filename": "100% -5dbm 50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 6,
+    "sha256": "fe437c32ed0645fda056ffa4635ebfaf085c75cfb2c75948fd46bcf1d1626a8a",
+    "array_sha256": "7c250e8bfafe6a6dc22ba212ddbbf57eca577c9335403ffb89098dc6d83388c8",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% -5dbm 56℃.xlsx",
+    "filename": "100% -5dbm 56℃.xlsx",
+    "temperature": 56.0,
+    "power_class": 6,
+    "sha256": "541796d989cb285c78e0a492befd0a8c9392ca76ee9a467242e3f9da633a3185",
+    "array_sha256": "9d1d8a27abd61afa5e55c2b1fbd61d8b991b4f94e3e94a153c0a26b7859f9b61",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% -5dbm 59℃.xlsx",
+    "filename": "100% -5dbm 59℃.xlsx",
+    "temperature": 59.0,
+    "power_class": 6,
+    "sha256": "8544244dc6f4dded17e1bce099cccff2f6d6cde060e9135c3914c4fa04d0cf53",
+    "array_sha256": "457da9be9e3d83bd777b1f26f68591dfc4f9bdccc722df01d01288ab81861e03",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% -5dbm 60℃.xlsx",
+    "filename": "100% -5dbm 60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 6,
+    "sha256": "9807a5becbaf967c3432cabd60bb22abcfefb6f9ca40ae90fc48a102c9aa468c",
+    "array_sha256": "365391ba26337bdf0b49cb18717c9655339153a2860ee1da8c814054faf9730e",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% -5dbm 66℃.xlsx",
+    "filename": "100% -5dbm 66℃.xlsx",
+    "temperature": 66.0,
+    "power_class": 6,
+    "sha256": "5724d7cfc0b025243e8e512b1ea4c4430d05ac8e632cb696b19c00eb4b0fa58d",
+    "array_sha256": "d00a46c011fdc37ee1ebf6d4d357896f4977089bfc52728a1ef004f42ca1acf0",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% -5dbm 70℃.xlsx",
+    "filename": "100% -5dbm 70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 6,
+    "sha256": "ff9e3f2e501ba3b41d73fe146ce24aaee80cedc0db7226878cb63fdc5ef5b793",
+    "array_sha256": "716a0a33e4b6f1351e70a62b511f3024aa64383aa90137360abe322855dbb495",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% -5dbm 74℃.xlsx",
+    "filename": "100% -5dbm 74℃.xlsx",
+    "temperature": 74.0,
+    "power_class": 6,
+    "sha256": "bd8d435a45751122d2059b5a2e274ce0bf38328eec602d7add50495980fe9d90",
+    "array_sha256": "cd22a97f408d9d9dbf3cfae0b0165b79374a40bae6ec70eaf63e2dfae14b5ff7",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% -5dbm 78℃.xlsx",
+    "filename": "100% -5dbm 78℃.xlsx",
+    "temperature": 78.0,
+    "power_class": 6,
+    "sha256": "30f4df82cfe555ba4910e01fdb8132e2a6166b74cf32adce410b2bdef05e6b62",
+    "array_sha256": "f19cfccd79388bd11dc9594562bcabd2f3f62c4085ad30093c1e16edec7d8dbb",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% -5dbm 80℃.xlsx",
+    "filename": "100% -5dbm 80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 6,
+    "sha256": "72f8b23f7e9aa4a900d9d83921e688addb66c15c932fb69f501938e7c6ca8dc8",
+    "array_sha256": "8dfbe46a7a7c0feabf3ca055e102c1679034227120b897a2e5e5e9c1e3e54236",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 0dbm 40℃.xlsx",
+    "filename": "100% 0dbm 40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 7,
+    "sha256": "4e4a5abd8f2b2d42c18912da8c8002a6372b2d1cc9f9e631eafa9e7ec8f00232",
+    "array_sha256": "bd95d389dfcaf9f2f0ef029024ca214abc42739ae083473426e4c4e62cc2f558",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 0dbm 41℃.xlsx",
+    "filename": "100% 0dbm 41℃.xlsx",
+    "temperature": 41.0,
+    "power_class": 7,
+    "sha256": "66565e1554a43a78299b8498d15482a19cece4923b637b8ccfd4bd685afbf6a0",
+    "array_sha256": "163a94d1493719dc64ee2947fc4e226da8e7a1e0d245245dc29be2f77a4ce7bf",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 0dbm 50℃.xlsx",
+    "filename": "100% 0dbm 50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 7,
+    "sha256": "700517bc1b8df53ea4d5126e5e9d20e7ec5668c32ed6a54d607d31edad45b732",
+    "array_sha256": "e081c574618ff9887dfa585adab2b3a17f39643137951556109bfe658e5c18b5",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 0dbm 60℃.xlsx",
+    "filename": "100% 0dbm 60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 7,
+    "sha256": "0fa94f1c76ce874082b5dc068605f7c266d7e9171d42cef5a127422c6c09f449",
+    "array_sha256": "ff6fe8395c43e186d22c9aa699b59aad1999c50518142bca4b5fbc4b9f99f16a",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 0dbm 61℃.xlsx",
+    "filename": "100% 0dbm 61℃.xlsx",
+    "temperature": 61.0,
+    "power_class": 7,
+    "sha256": "4b42fb731a8b85b06aa84e77741dbdb425d2ce1d859e4ca9f63f201f63579897",
+    "array_sha256": "9078ac3ce35ea3a7e0dfc9d8aa6138513b44652d0ed0163b27b66113b94d578f",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 0dbm 64℃.xlsx",
+    "filename": "100% 0dbm 64℃.xlsx",
+    "temperature": 64.0,
+    "power_class": 7,
+    "sha256": "7425e061cede5c3a5f3de2b52297d1caa74d1ec47d59b928b0935e2ce7f49301",
+    "array_sha256": "ff208ce1083a8df5c8b3568680fea29522f91317e4f6d675f5801dc28303cc99",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 0dbm 67℃.xlsx",
+    "filename": "100% 0dbm 67℃.xlsx",
+    "temperature": 67.0,
+    "power_class": 7,
+    "sha256": "f1263f104e48f52aa743092d74451e5a43ca22e29f1520fd3fafc4d2b84e9cb3",
+    "array_sha256": "5da64e7921bfacd2288fba9cfbcfc2cbbee7923f4aeb3e4e88ec054a2aee09f6",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 0dbm 70℃.xlsx",
+    "filename": "100% 0dbm 70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 7,
+    "sha256": "c7961860144a6a465553047b905c3bd89db602ecc1fa54c58078300e5d856600",
+    "array_sha256": "842080d635f5330cb8abc0b0d51af528064f1b885fb7242ad812f66bb9225796",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 0dbm 71℃.xlsx",
+    "filename": "100% 0dbm 71℃.xlsx",
+    "temperature": 71.0,
+    "power_class": 7,
+    "sha256": "74fe97d47d07758e9dfc6cad47bcdbe1a7053a45aff53765c4bec29dee284030",
+    "array_sha256": "b3c0b8f2c7dee0c1f8da474d57fd7f4d772cbc41a6e9a241fe887c556ef5c346",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 0dbm 78℃.xlsx",
+    "filename": "100% 0dbm 78℃.xlsx",
+    "temperature": 78.0,
+    "power_class": 7,
+    "sha256": "a2e61733063834422fd9d6b94993a5c282535b8b50b6e790634f264baa30e9e8",
+    "array_sha256": "74a505a75f5ad39610e72a38fe4523577ba98cba848a891ce0f686e04ed723c3",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 0dbm 80℃.xlsx",
+    "filename": "100% 0dbm 80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 7,
+    "sha256": "4952a443c8c0c68dc4c9e6e59af3ae885ea18074461d5f399854c4898791ad90",
+    "array_sha256": "ebeebce274394785cdc153980e698bd45c30fac0f6f16418734ab4c6ee19319c",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 5dbm 40℃.xlsx",
+    "filename": "100% 5dbm 40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 8,
+    "sha256": "9433c94a2e630c5cf7df4d92303da87c01b19bbaf59a1360ec8346c8bf019b6d",
+    "array_sha256": "a3a66b2f9fbfca4d53ab17c26416384e4684bab0ed803bc296ee1027cc1187bf",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 5dbm 46℃.xlsx",
+    "filename": "100% 5dbm 46℃.xlsx",
+    "temperature": 46.0,
+    "power_class": 8,
+    "sha256": "9df90b6e4ccd764a08e3261e928ed19ace12bb02ade02f6930fed23a345bd0d3",
+    "array_sha256": "f3b3b0d26d1a7f2846c564b15d357d009a1ef05f07f9cf5269c2971e92433526",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 5dbm 50℃.xlsx",
+    "filename": "100% 5dbm 50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 8,
+    "sha256": "cccf105bbf364f1c220edabf69f087faffa29bd57024584eab60306297fc8ea5",
+    "array_sha256": "ccb464a36b0708b4cc041b9cb54e654f6ff8130195cc15bf4a20c23ba3eedf08",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 5dbm 60℃.xlsx",
+    "filename": "100% 5dbm 60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 8,
+    "sha256": "41768420e98f38c8ea70ebac2fc2933312e7cefd2712ac11647084e9922e4a29",
+    "array_sha256": "8cce21b225f04b5e99678fa565f8ddfed8b316bde510e49320cb033b572f21e9",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 5dbm 65℃.xlsx",
+    "filename": "100% 5dbm 65℃.xlsx",
+    "temperature": 65.0,
+    "power_class": 8,
+    "sha256": "559f7493f9bd6c81ab25711b8dc02b5dc248018194e69040c54c475b9972a0d5",
+    "array_sha256": "4cb5f039daaf358a0437881dad50145aa6947847043e29f06479ac9a6cd3a508",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 5dbm 66℃.xlsx",
+    "filename": "100% 5dbm 66℃.xlsx",
+    "temperature": 66.0,
+    "power_class": 8,
+    "sha256": "ac2d6aafdd706ee79b7b8269c6c416cfdf0ca1fefbbc2eb07d8c047a70576604",
+    "array_sha256": "a4ca1647279c34fbdd95e8dbf8a1adf3cf6b9691ca597ff1ddfb4a193707e3f2",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 5dbm 67℃.xlsx",
+    "filename": "100% 5dbm 67℃.xlsx",
+    "temperature": 67.0,
+    "power_class": 8,
+    "sha256": "9735b0320463ab4e3e10e4ba7afc31e53364445455a805515e6158bcf6bdff47",
+    "array_sha256": "5a6c6da78b05e9ee29df68f26bb8f34f4cd3e58c62c801d02e38787ac42af540",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 5dbm 70℃.xlsx",
+    "filename": "100% 5dbm 70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 8,
+    "sha256": "ad5a1606d74328a174e684f9a9f126a92470616078c65cda865a31cc841d2940",
+    "array_sha256": "e155966bae4f9ae24597b6ae5881a167c53a1f542c4a94608fdc29899dbaf587",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 5dbm 75℃.xlsx",
+    "filename": "100% 5dbm 75℃.xlsx",
+    "temperature": 75.0,
+    "power_class": 8,
+    "sha256": "45503b0f4516e2dc5df53bfd55d1387bd130b8d4dc7d25f4e67e7dae4528c68a",
+    "array_sha256": "20662142989c2843aeca2059a7bf715faf876e7223d9e4816e7bca029291f2d4",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 5dbm 78℃.xlsx",
+    "filename": "100% 5dbm 78℃.xlsx",
+    "temperature": 78.0,
+    "power_class": 8,
+    "sha256": "7448da5b2e891d4fe2c7109432d8141f26fbb044d599608aaac6f2a35525bbee",
+    "array_sha256": "ad0e4948e63f9c5fccdfffb55c8facdb34bfca38ad0b8b7e26f013aac0f35d8b",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/100% 5dbm 80℃.xlsx",
+    "filename": "100% 5dbm 80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 8,
+    "sha256": "c9f1d7915218b0a82f81bf5851efaed28224b7962ab831f9a317555aba7f1bd0",
+    "array_sha256": "6204a1765e9331fe0906e04d1caff67a3360b0d9f115d2e4e1d6a27c6e1310a1",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% -5dbm 40℃.xlsx",
+    "filename": "20% -5dbm 40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 0,
+    "sha256": "993cb9bc07c7ade93fad92f1c8bbf2099ffc95110212667f0fe711a9fddea8b2",
+    "array_sha256": "02441af1173cb8f2bf713361a98635809c86e32d1e56660f4795cf7e2eb58c55",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% -5dbm 48℃.xlsx",
+    "filename": "20% -5dbm 48℃.xlsx",
+    "temperature": 48.0,
+    "power_class": 0,
+    "sha256": "a38d2c53cbab2872d827f83962b1ffb4a1cd87c955924fceaadfd902294725f8",
+    "array_sha256": "3090d35eaeb2e5477a0b5e1353b758deaa9a9c395bcbd59842158369521b8e4e",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% -5dbm 50℃.xlsx",
+    "filename": "20% -5dbm 50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 0,
+    "sha256": "45a5b9dfe05473d0e392898ff150680268a8bf871d0bf95b373eaa745d5a3aba",
+    "array_sha256": "ecaf1b2f64d82ee4c333b9d84b1c9b527256948c61fd57132d9cc1864713ba0f",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% -5dbm 51℃.xlsx",
+    "filename": "20% -5dbm 51℃.xlsx",
+    "temperature": 51.0,
+    "power_class": 0,
+    "sha256": "9731be03e1a2f24384dcb4b649e3e6c8eda6223ca4d8e2a416b5396b0a4bfa0a",
+    "array_sha256": "e24c8aba6c591419a539e84c5e9be420f31a9fa7d8dfed58f01e68c91a6637e0",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% -5dbm 59℃.xlsx",
+    "filename": "20% -5dbm 59℃.xlsx",
+    "temperature": 59.0,
+    "power_class": 0,
+    "sha256": "3ad39f09db200236dea959cf23f8dd47fb61686b592bc5cb7456e914b6f71e39",
+    "array_sha256": "7378381fd6a65b13ab6aa53c91ebcbe1c1b12ddaa6d80e5a70658ca2d851c223",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% -5dbm 60℃.xlsx",
+    "filename": "20% -5dbm 60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 0,
+    "sha256": "5047999fd824bb9756e5fd398e8bf802ba4e8fa97ab6db1242676f10cd316d91",
+    "array_sha256": "23a66eb7f3963b149de41eaddb73b9b47e01178f037a0f1d6659adaf74c0ca69",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% -5dbm 68℃.xlsx",
+    "filename": "20% -5dbm 68℃.xlsx",
+    "temperature": 68.0,
+    "power_class": 0,
+    "sha256": "52e9e1f4bbc237bbb902735662ffcf130b4720b87b5572772270b35cf87666af",
+    "array_sha256": "d5ada335cb2b24441e40e0973b32d3ef3561ff52d51eff7385b5ed562b5cfbf3",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% -5dbm 70℃.xlsx",
+    "filename": "20% -5dbm 70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 0,
+    "sha256": "cdd6a3183c6d5a6517457e8726703fd76d3f2cacbe19b28b1b6b5b6bb8e7b3b8",
+    "array_sha256": "99309a6745f8c46479fa8e2776afb73e4ae6ab25d33b60f5f25e2854dcd5b385",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% -5dbm 71℃.xlsx",
+    "filename": "20% -5dbm 71℃.xlsx",
+    "temperature": 71.0,
+    "power_class": 0,
+    "sha256": "adee47dc52fdf13db3aa7254889662378bc2fda85045c5b5019ce1860425b1de",
+    "array_sha256": "6a4cf2f8b1352bb617d4907b643ea321e0b6396b2921763ca252fc9b20accf51",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% -5dbm 72℃.xlsx",
+    "filename": "20% -5dbm 72℃.xlsx",
+    "temperature": 72.0,
+    "power_class": 0,
+    "sha256": "ec05d1f177e5cae175873a928b8bbb14b5fff0e315c995fed95f506e2c4b899c",
+    "array_sha256": "6590f640047eaea51ea64757515584470dd20e77b625c5fdc207a53939ead754",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% -5dbm 78℃.xlsx",
+    "filename": "20% -5dbm 78℃.xlsx",
+    "temperature": 78.0,
+    "power_class": 0,
+    "sha256": "98c32d5ff31a536e52fc37844c59cb29dd667ca0339a433727d355c0fa933c6f",
+    "array_sha256": "796856b05270b3035627097a4a1fba4a3e8d4c5893b8a9cadb26e99094119cfc",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% -5dbm 80℃.xlsx",
+    "filename": "20% -5dbm 80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 0,
+    "sha256": "a3f6dc7396f296acd2954e1a69c187d395ff2efab3722b05ce724a3ca558f632",
+    "array_sha256": "9f8a9d7c93998c06b54b841c06d2034da178cb20b4d2241203017e2c1ba808c7",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 0dbm 40℃.xlsx",
+    "filename": "20% 0dbm 40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 1,
+    "sha256": "85f471832141c37386c7f0504ebd64d8bf909a78b73a3b16bb89eb99e80390b4",
+    "array_sha256": "6c1086b805402d953b939a541be032d1283384dcaba78d95004486b1395625e2",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 0dbm 42℃.xlsx",
+    "filename": "20% 0dbm 42℃.xlsx",
+    "temperature": 42.0,
+    "power_class": 1,
+    "sha256": "b641f36daacc696a2bd84080152cfd7b90a8ec7b7cc867181e08cfaa15f36cc4",
+    "array_sha256": "e643c7fa4abbaf637a7838b90563ad51fa3f470e495b587fdb7266f3a78c80ef",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 0dbm 50℃.xlsx",
+    "filename": "20% 0dbm 50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 1,
+    "sha256": "abe6eeb2183c69c98fdaef2091575fd98168ae0a6182751371d2a991a2190103",
+    "array_sha256": "aaac7d6185459e4d4f4174e52be0d5c4af2f7197006a98c1bdac2729ee01f1f2",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 0dbm 51℃.xlsx",
+    "filename": "20% 0dbm 51℃.xlsx",
+    "temperature": 51.0,
+    "power_class": 1,
+    "sha256": "3dd653be4c8ef6909a92b4ae8e1a43dede7d23424871c617c3400c1be02a92c5",
+    "array_sha256": "9b1d244790dadd2bd600ba1732877e69e77c314bf5dce4c05fc66ea61c0fb697",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 0dbm 53℃.xlsx",
+    "filename": "20% 0dbm 53℃.xlsx",
+    "temperature": 53.0,
+    "power_class": 1,
+    "sha256": "aae803d1db1c3522b31a18d61e9c8b12efca7cba11622e55b0953f4b123b62ab",
+    "array_sha256": "309994d30ccf774a2369d2155f8b43ad0175c1daf8c816ed316f2df79c5ad441",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 0dbm 56℃.xlsx",
+    "filename": "20% 0dbm 56℃.xlsx",
+    "temperature": 56.0,
+    "power_class": 1,
+    "sha256": "75f3a1d298e703f7e6bb6d2f2941cbeb596ec07ec3f6775b4be2677072eab6e4",
+    "array_sha256": "9c7982872bb61c9fedf0b37fc85f212d0c390f59fb769dfbf0ddfeed664870b7",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 0dbm 60℃.xlsx",
+    "filename": "20% 0dbm 60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 1,
+    "sha256": "e6eb502d36c9d37f2f88b85dc8be685ade9142e9ad548b7bbcd8a3ab928253f6",
+    "array_sha256": "1e42beb26156bb1dc89e9b837690a178ed7a94773835ecb9d5295c37cf024e6b",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 0dbm 70℃.xlsx",
+    "filename": "20% 0dbm 70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 1,
+    "sha256": "f714d3e2fe3b2c065ae2d36140ee16c5ae141713e362c13646a7e03836bf2b01",
+    "array_sha256": "ac86fafc954bf0798b7661376f5166a05c64ab595863822e5c2c21e15067b840",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 0dbm 76℃.xlsx",
+    "filename": "20% 0dbm 76℃.xlsx",
+    "temperature": 76.0,
+    "power_class": 1,
+    "sha256": "3fb2c6610ed4eaa050015150d6ba107351b8afa08dd06b48876b4a6ac8173114",
+    "array_sha256": "2cf0613a62a7b09cb3689216ffecd04ac6c145a6222fb596594a6046ca5c524b",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 0dbm 79℃.xlsx",
+    "filename": "20% 0dbm 79℃.xlsx",
+    "temperature": 79.0,
+    "power_class": 1,
+    "sha256": "6e14dc9841cadbfacab5e872780517dc6f19320ef2fbfcc8ada7438aa3450385",
+    "array_sha256": "5fec6ffa70d6b9d3d2ec40c0569771f877080e9967c1d3f8ec1e5ea65cfef4bd",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 0dbm 80℃.xlsx",
+    "filename": "20% 0dbm 80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 1,
+    "sha256": "61bc94cdef166bff09a698c9f9bda499c83e975c63413332f36f684d3d1e3b62",
+    "array_sha256": "d7c05d71ac1152dbf08feafa330a252074c338441c47382e121d7e03458264fe",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 5dbm 40℃.xlsx",
+    "filename": "20% 5dbm 40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 2,
+    "sha256": "fcb3db4aec826a52c40b4359401ae219274126738a5c68c013206488e71d2002",
+    "array_sha256": "1962185e96cfa4df38033037d8e6cfccf2a6656837563d7e0a20991cd843c0b2",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 5dbm 43℃.xlsx",
+    "filename": "20% 5dbm 43℃.xlsx",
+    "temperature": 43.0,
+    "power_class": 2,
+    "sha256": "ee8032e4927839e24cac62434c815af94e080abaa6de93e5fb032f40747801c2",
+    "array_sha256": "584d6c7c484b0487279e2ce0955579cb01c3b415b8bc2f3dcbcbb97df7947b62",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 5dbm 50℃.xlsx",
+    "filename": "20% 5dbm 50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 2,
+    "sha256": "c32bb086e9d7f9bccc3abce9ffa42ff128ea79367ef9ebe8647d7db39b3b33c5",
+    "array_sha256": "0dbd34a76c00bea8c516e0c3f42df1c2564ea57e0d1cff9904fee3502c8097f5",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 5dbm 51℃.xlsx",
+    "filename": "20% 5dbm 51℃.xlsx",
+    "temperature": 51.0,
+    "power_class": 2,
+    "sha256": "3763cba5711eea47036a23df5f0d5366dbda7e447b6a1add5495809edc5f9a32",
+    "array_sha256": "d5816432bc21e3271e308dd8932addf9660659d6bc9cc2d4d5fdec2e36cb366b",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 5dbm 53℃.xlsx",
+    "filename": "20% 5dbm 53℃.xlsx",
+    "temperature": 53.0,
+    "power_class": 2,
+    "sha256": "1934fea26de722f11f1537cad6ce06d728b930ae7b6b7c324d1416b10d9d8528",
+    "array_sha256": "630cb5487408c99054e1172186ce998126b2530d6f8cbdafd47edfd75cc3481a",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 5dbm 56℃.xlsx",
+    "filename": "20% 5dbm 56℃.xlsx",
+    "temperature": 56.0,
+    "power_class": 2,
+    "sha256": "560af54400af158e884840fd185aad86d9c507298af3a1173bda0c9175a2c487",
+    "array_sha256": "306555f448c96948db7aabde2ca8760a755f3d20fba2115cb177fd601506f9ca",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 5dbm 60℃.xlsx",
+    "filename": "20% 5dbm 60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 2,
+    "sha256": "733fc1ae159e2b47058a238fd85d8d398d9c09e25b6c395911f602680ba251e7",
+    "array_sha256": "82bc0defe697ed96e4757c26760001d3e813e50151f77f44811b9e0b2d99be0b",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 5dbm 70℃.xlsx",
+    "filename": "20% 5dbm 70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 2,
+    "sha256": "fbe0c2326a568200059cda00b06c91252419d0861a2793da2e31a07e8d6166be",
+    "array_sha256": "0da545021f6149f02a7bebfd8c888b88b8061d8ab22eb47e73d8c31473e41026",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 5dbm 72℃.xlsx",
+    "filename": "20% 5dbm 72℃.xlsx",
+    "temperature": 72.0,
+    "power_class": 2,
+    "sha256": "773b206cf60aa9acdc370e514dd7f306cd3ae0053e35060b0ddbe86666f1e384",
+    "array_sha256": "026b10daab8d6210d83adc426c414b20b1f141fbd9d0d0cded002b9b41ecd018",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 5dbm 74℃.xlsx",
+    "filename": "20% 5dbm 74℃.xlsx",
+    "temperature": 74.0,
+    "power_class": 2,
+    "sha256": "7fd46d379f991659c835630a4261fefd51acf4af68df7e01ecaa6684e1524bc7",
+    "array_sha256": "1eaffbdd14d6e51f9b8592cf60696df0b0245e7f67c8cded5563f0caa80ee4a5",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/20% 5dbm 80℃.xlsx",
+    "filename": "20% 5dbm 80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 2,
+    "sha256": "6ed8ccd6a570d4e71614b1c8053fd0a1ed8d8234a88e32f8b0241bf40158c3ea",
+    "array_sha256": "cf07364d7ed5f20b65b74ee93f8cdd6b3503b6633eb4766819b73f8545a5e6f7",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50%  0dbm  42℃.xlsx",
+    "filename": "50%  0dbm  42℃.xlsx",
+    "temperature": 42.0,
+    "power_class": 4,
+    "sha256": "f9e06f18603e2858d937f601070ef77ecf7e051ccc5f7e6efd2ef78027e059de",
+    "array_sha256": "93e45a85a0287380c828146e8760e88af4169150ae735ea1c1806c12480633f7",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-16 00:48:13"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50%  0dbm  48℃.xlsx",
+    "filename": "50%  0dbm  48℃.xlsx",
+    "temperature": 48.0,
+    "power_class": 4,
+    "sha256": "36405b4385e36bafad7842ddf58b3244b287a1f93eee265c9a2f11ba0f8ac729",
+    "array_sha256": "1e236cbf1dc8513302b135b6efa7d93fdacb5167218dd0e677a7818d77e6fba9",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-16 00:35:13"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50%  0dbm  68℃.xlsx",
+    "filename": "50%  0dbm  68℃.xlsx",
+    "temperature": 68.0,
+    "power_class": 4,
+    "sha256": "e116368f8e5246b4d15822948a56c924898a8dcc34ff47379f05902ec086d288",
+    "array_sha256": "0e2225498cd53c118aebb493350447b8257df994debbdd119844856c5a1d1342",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-16 00:20:46"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50%  0dbm  80℃.xlsx",
+    "filename": "50%  0dbm  80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 4,
+    "sha256": "9aee1c9366fede5248c46fc2128bf8ea2037ca2c59b90258672a6d63c4e182c8",
+    "array_sha256": "b9a6b2d3baaf4a48dac9df485dd1cd3036396a110d39b1b908cf013052c0f025",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2856,
+      "Stop(MHz)": 2876,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 22:38:56"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50%  5dbm  50℃.xlsx",
+    "filename": "50%  5dbm  50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 5,
+    "sha256": "86087205a444f28335768b449709c699a214e376e4408e9c6e14a4086a75e109",
+    "array_sha256": "e58bb25cbc834f40c97fc59f5b34e0f139fcb8f3614733c2e8e84ae30e0b14aa",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 12:34:13"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50%  5dbm  60℃.xlsx",
+    "filename": "50%  5dbm  60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 5,
+    "sha256": "56c53b6c53795c80950cee2d939c2e299026bd0c9807712d386c2432f6b31f1a",
+    "array_sha256": "e11a449b0e4dc040d6e63c7b84bae3b9296fbb3d663b620008231dcd135ed81c",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-01-15 16:19:55"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% -5dbm 40℃.xlsx",
+    "filename": "50% -5dbm 40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 3,
+    "sha256": "4aef19f7fa7ad96405baccb5f9f9a17c7f39fa741fca51f0dce3c5dd05153f1a",
+    "array_sha256": "5ae6c34c87713d7de5b6123af3c14d4692d1389f891c45e6b71f16c40a9e7f72",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% -5dbm 42℃.xlsx",
+    "filename": "50% -5dbm 42℃.xlsx",
+    "temperature": 42.0,
+    "power_class": 3,
+    "sha256": "42f005e0b9388064032ff6ed7761afa2a6db1ecd0fdc7140a67e79867bccdd5a",
+    "array_sha256": "1db774f1347f310fdfd2f6b9b81161c3f66809ff77997aede879e678e10775bc",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% -5dbm 50℃.xlsx",
+    "filename": "50% -5dbm 50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 3,
+    "sha256": "164dfae503b30d8f811224a15a9cb2a189bcf934d07abb65a8a00c7b8fbf6d61",
+    "array_sha256": "20539829e16ee69dfb4de855401f7f491aa2b1c53245d84f8ff2b8bfd486e89e",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% -5dbm 56℃.xlsx",
+    "filename": "50% -5dbm 56℃.xlsx",
+    "temperature": 56.0,
+    "power_class": 3,
+    "sha256": "9183410d52da4f7bc4f95136a0165c88be3068f249d050722e231a60c325721c",
+    "array_sha256": "ff23f09c836a39092e9eb4386485710e13a181d351f2547d76cec55a9199340f",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% -5dbm 60℃.xlsx",
+    "filename": "50% -5dbm 60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 3,
+    "sha256": "6f49265f6e269c273a8c73cacc7a5db6f405a195e6c6bd6d86c095bc88963425",
+    "array_sha256": "05f5ed170b909fa185d330a8bf4e6a0048b241675280db95a5b3f658fbaa1424",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% -5dbm 62℃.xlsx",
+    "filename": "50% -5dbm 62℃.xlsx",
+    "temperature": 62.0,
+    "power_class": 3,
+    "sha256": "69955b712c329cf5f92bd0c5d3174318334481980b3d0c47e75d74a1fa895256",
+    "array_sha256": "9a32a5185f64c8ffc33b87aaa9fce8f3d6139a06774a44aeccef3f8a6727cac0",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% -5dbm 65℃.xlsx",
+    "filename": "50% -5dbm 65℃.xlsx",
+    "temperature": 65.0,
+    "power_class": 3,
+    "sha256": "7af810ed586b6e9f13ac7ea293bae42f38e841410f9fea3395c5b1a3590f1404",
+    "array_sha256": "4a742fad95eafc999ce1688ebaf35dd0ae13c0760ad541dcc7bef2bfc5c7c489",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% -5dbm 70℃.xlsx",
+    "filename": "50% -5dbm 70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 3,
+    "sha256": "d945b6d87303e71af0206bd6b0ac5cbe98374204c45a0a01cbc533c564cc571d",
+    "array_sha256": "276e5415f8a26ff7ff51126d82c8871c5d07ae066d47c509d53a059b79c28cce",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% -5dbm 72℃.xlsx",
+    "filename": "50% -5dbm 72℃.xlsx",
+    "temperature": 72.0,
+    "power_class": 3,
+    "sha256": "b7c11f5ab146a2d278f9493c4e1dc38ffd279a08e64673be7ce3519d4a5230eb",
+    "array_sha256": "53598e66b1563ad8269c494a15c2cc8cc26a31447b0604dbd0657243b250582b",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% -5dbm 76℃.xlsx",
+    "filename": "50% -5dbm 76℃.xlsx",
+    "temperature": 76.0,
+    "power_class": 3,
+    "sha256": "679589ade7ecf35b85281550f38f13b6c05e8dcf3c24372b53e38c057045797c",
+    "array_sha256": "43e967be10364bc65a68dcafb180434dcd9bffae63ad416035b63359c3659565",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% -5dbm 80℃.xlsx",
+    "filename": "50% -5dbm 80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 3,
+    "sha256": "8bcf28676a6ab9bdad2026862574720fd25619782db149db3dadb1c33dfbfe83",
+    "array_sha256": "04a8dd1b7e4d64a3ddbfe0429f41cfdd28c00d19e965017696ea4dba3eaa9f23",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": -5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 0dbm 40℃.xlsx",
+    "filename": "50% 0dbm 40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 4,
+    "sha256": "696b561add4745db0dff8fa7c8833024861bd4847a2fcf6ce1e7fecb54caa028",
+    "array_sha256": "9f2e32977e9d7cabf4d4ab36a66b0195584aae9396abfabf3efe87807269f54e",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 0dbm 45℃.xlsx",
+    "filename": "50% 0dbm 45℃.xlsx",
+    "temperature": 45.0,
+    "power_class": 4,
+    "sha256": "735d4c6acbb99c79360ea21b09447ed18f8ac51febc32a2241be6df460f92da7",
+    "array_sha256": "82378f5d579ad625e18270c9f34c5bfd4cece4b9d7f777a2e34cbc52b488d4fa",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 0dbm 50℃.xlsx",
+    "filename": "50% 0dbm 50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 4,
+    "sha256": "a90aed837fcf5822076f9d7e5afa8d52a6749fb22c8149d924db3a48e3434cd5",
+    "array_sha256": "3f116490329a7023783d7d00de42e2dd5116c0b225f7113651c7c5b8ae6bb2b2",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 0dbm 55℃.xlsx",
+    "filename": "50% 0dbm 55℃.xlsx",
+    "temperature": 55.0,
+    "power_class": 4,
+    "sha256": "b9109c4eef5e3b4f8c54e4c6d967ee5e50651d3fec0aa1ff3c898b6addca5cde",
+    "array_sha256": "83ec21e57c71ce211f111224b9116879f2e5e1bf51f92148015e2c132bc776fb",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 0dbm 57℃.xlsx",
+    "filename": "50% 0dbm 57℃.xlsx",
+    "temperature": 57.0,
+    "power_class": 4,
+    "sha256": "a99b6b99f4059be0b79145d21a6007d667a363f2f0cdd6a4b2f92f8c9236511c",
+    "array_sha256": "4ad67accd99d2370c29256bf42a1abd6a680678bd9fc8aff806cfd7b2620b30b",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 0dbm 60℃.xlsx",
+    "filename": "50% 0dbm 60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 4,
+    "sha256": "42d2a1f653f16b2d6c24344d84acf50d30f6e305f2b14afa6ace06a51ce72fd3",
+    "array_sha256": "a93546e88958c970165d5d030dee8ebf948ac791aabfe9be2b45288e44ca850a",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 0dbm 65℃.xlsx",
+    "filename": "50% 0dbm 65℃.xlsx",
+    "temperature": 65.0,
+    "power_class": 4,
+    "sha256": "16ee97c1f6800fd86beca2159f6572222188322af9d4dde46327739e7dc01e69",
+    "array_sha256": "504935c5016e24d5c3c0ff338f3983172a3e6d19bc24f373725daf4a289dda14",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 0dbm 70℃.xlsx",
+    "filename": "50% 0dbm 70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 4,
+    "sha256": "ed160d4afbb94d0eb4de3bdd003b72fae66a1db50ee8d94e56d83c629fc0b660",
+    "array_sha256": "3be87665fe584e371bb66bd4533e1345ab1d703108e3ed5ad15d95caab0977a0",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 0dbm 75℃.xlsx",
+    "filename": "50% 0dbm 75℃.xlsx",
+    "temperature": 75.0,
+    "power_class": 4,
+    "sha256": "1a36cd0d848cf8ce57c347bbd57672645bb23990d6178d6f424923cfc740d332",
+    "array_sha256": "e6b35b475b972597a9549e1bbf0bc9d2de6f6b91adbf10cde52572d6b5c5d6d9",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 0dbm 77℃.xlsx",
+    "filename": "50% 0dbm 77℃.xlsx",
+    "temperature": 77.0,
+    "power_class": 4,
+    "sha256": "97a95bc943acf3263dad76c9b55d8b0bdd88baedd8d8481f5bb9be7c582ab4c7",
+    "array_sha256": "0c0f005abac84a9bbb1f5100ecf06285871eb5a15c180bd16a60a6a39ec11265",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 0dbm 80℃.xlsx",
+    "filename": "50% 0dbm 80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 4,
+    "sha256": "39a890e3e4530927dc4ccb2304414ed74d2e842b25112ef9fce4cad28e28c75b",
+    "array_sha256": "63a8bf513a9525442917ca764ac6803532547e2ce175e9c7747a74911abd3714",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 0,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 5dbm 40℃.xlsx",
+    "filename": "50% 5dbm 40℃.xlsx",
+    "temperature": 40.0,
+    "power_class": 5,
+    "sha256": "009b8c5252e34de0a38a632cd198a4edca7ce2c32c0f2d53f0cc4caf5d1e9933",
+    "array_sha256": "ba89bbec3a300f3aaf9882d3129fe8f599f413c8fea09761baf9dff62a754b37",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 5dbm 49℃.xlsx",
+    "filename": "50% 5dbm 49℃.xlsx",
+    "temperature": 49.0,
+    "power_class": 5,
+    "sha256": "f66fb10bf5377b1f00921dff9aff6d1fb6ef7df089c73e0f9f7c10a125b648e0",
+    "array_sha256": "4cd58def69487d22468a2d6b88ca4535fffad786c5a385fd71284c9e9daddd17",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 5dbm 50℃.xlsx",
+    "filename": "50% 5dbm 50℃.xlsx",
+    "temperature": 50.0,
+    "power_class": 5,
+    "sha256": "1836e08c7d38dff39da94b9b3afc28251600d2ba2c9d168c2c0803854738f90d",
+    "array_sha256": "246a420cf530f384fdd76f99de7c42c4bc27fc45718f19141deebb67275bbfea",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 5dbm 52℃.xlsx",
+    "filename": "50% 5dbm 52℃.xlsx",
+    "temperature": 52.0,
+    "power_class": 5,
+    "sha256": "abc7b80aab7f3b7973f5f57ae0323f27bea177fb674eee2636871650ec0d7a60",
+    "array_sha256": "72fed348e07d4b6720ada22d2d7f688ae4cb562cb8ebc6a3e7ca20c9b0f039c3",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 5dbm 55℃.xlsx",
+    "filename": "50% 5dbm 55℃.xlsx",
+    "temperature": 55.0,
+    "power_class": 5,
+    "sha256": "76d75c25ed7b6d8e51c4eaa5225b0e6f63708baa72c9b77d3eb9ef27cea27dfa",
+    "array_sha256": "a9b6fdb3d5a1258d9091bcc4fa3781e579bebbff96909cbba3dfada2a9747787",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 5dbm 60℃.xlsx",
+    "filename": "50% 5dbm 60℃.xlsx",
+    "temperature": 60.0,
+    "power_class": 5,
+    "sha256": "e09ac3cf3e6f9b34bac1c3c6b6825dc642500d45ee8021aaf425d68a1c0657c7",
+    "array_sha256": "ba37d17f5ce575b7277d668ca3693801d8087566fbf6a6daddb247acc4250622",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 5dbm 66℃.xlsx",
+    "filename": "50% 5dbm 66℃.xlsx",
+    "temperature": 66.0,
+    "power_class": 5,
+    "sha256": "75094121d0e09c8f0245904370d62620b08fc21ce1152a3bef2937821ae06e56",
+    "array_sha256": "3e928c1684620a53bdb0d709f0353618b62964fe422b795910f40b10810484d5",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 5dbm 70℃.xlsx",
+    "filename": "50% 5dbm 70℃.xlsx",
+    "temperature": 70.0,
+    "power_class": 5,
+    "sha256": "cd8fa5c3e7194669975103c03e739e5efea54f65153652394f70b2615f15cfc1",
+    "array_sha256": "08f3983049877c1cba8531ced08f444badcd9e121ab2d4a4d0189bd416fbebe2",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 5dbm 78℃.xlsx",
+    "filename": "50% 5dbm 78℃.xlsx",
+    "temperature": 78.0,
+    "power_class": 5,
+    "sha256": "fb87f5ff202f8fe2d52366c6f1d50e9a36e07a7d3f4f65fe336fa5798d0bee3e",
+    "array_sha256": "95e24c5e23038e30a16cc634d47dfdd9ba32d6304a67a0148ae34be2510dfc07",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 5dbm 79℃.xlsx",
+    "filename": "50% 5dbm 79℃.xlsx",
+    "temperature": 79.0,
+    "power_class": 5,
+    "sha256": "94e1999bf5fa075b49dc328ea93cb7311989cabcec76b4a1f6c803ca55dfde1c",
+    "array_sha256": "4ef956da670bbdd4544bc723eb579207d285ad2606e93ae368a1a7a01dfdd800",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  },
+  {
+    "path": "data/raw_spectra_validation110/50% 5dbm 80℃.xlsx",
+    "filename": "50% 5dbm 80℃.xlsx",
+    "temperature": 80.0,
+    "power_class": 5,
+    "sha256": "30853544e63077ce190831602c9d6a6a5d0ef685af5f67c5d40a3184cf9d4dbe",
+    "array_sha256": "e50700e4a9d1b80d5bfcb33fb79792e1a666b5f95a3fc60d3651df00b009f1de",
+    "config": {
+      "Mode": "Continuous",
+      "Start(MHz)": 2858,
+      "Stop(MHz)": 2878,
+      "Points": 200,
+      "Out Loop": 10,
+      "Loop": 100,
+      "Power(dBm)": 5,
+      "Threshold(%)": 1,
+      "Check Time(min)": 1
+    },
+    "created": "2026-07-07 14:07:28"
+  }
+]

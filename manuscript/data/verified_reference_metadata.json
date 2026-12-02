@@ -1,0 +1,1487 @@
+[
+  {
+    "key": "ouyang2023",
+    "DOI": "10.1088/1361-6501/ac95b6",
+    "title": "Temperature dependence of the zero-field splitting parameter of nitrogen-vacancy centre ensembles in diamond considering microwave and laser heating effect",
+    "authors": [
+      {
+        "given": "Kechen",
+        "family": "Ouyang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zheng",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Li",
+        "family": "Xing",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0612-187X",
+        "authenticated-orcid": true,
+        "given": "Xiaojuan",
+        "family": "Feng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5204-3403",
+        "authenticated-orcid": true,
+        "given": "Jintao",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cheng",
+        "family": "Ren",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xingtuan",
+        "family": "Yang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Measurement Science and Technology",
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          10,
+          19
+        ]
+      ]
+    },
+    "volume": "34",
+    "issue": "1",
+    "page": "015102",
+    "article-number": null
+  },
+  {
+    "key": "yang2023",
+    "DOI": "10.1109/JSEN.2023.3325832",
+    "title": "High Spatial Resolution Thermometer Microprobe Based on the Nitrogen-Vacancy Centers Ensemble in the Diamond Particle With Tapered Fiber",
+    "authors": [
+      {
+        "given": "Hui",
+        "family": "Yang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "School of Information Engineering, Suqian College, Suqian, China"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4932-3292",
+        "authenticated-orcid": false,
+        "given": "Guo-Bin",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "College of Telecommunications and Information Engineering, Nanjing University of Posts and Telecommunications, Nanjing, China"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Xu-Tong",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "College of Telecommunications and Information Engineering, Nanjing University of Posts and Telecommunications, Nanjing, China"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Fei-Yue",
+        "family": "He",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "College of Telecommunications and Information Engineering, Nanjing University of Posts and Telecommunications, Nanjing, China"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7798-4410",
+        "authenticated-orcid": false,
+        "given": "Guan-Xiang",
+        "family": "Du",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "College of Telecommunications and Information Engineering, Nanjing University of Posts and Telecommunications, Nanjing, China"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "journal": "IEEE Sensors Journal",
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          1
+        ]
+      ]
+    },
+    "volume": "23",
+    "issue": "23",
+    "page": "28633-28639",
+    "article-number": null
+  },
+  {
+    "key": "avila2025",
+    "DOI": "10.1109/JSEN.2025.3628661",
+    "title": "Enhancing All-Optical NV Center Magnetometry With Machine Learning: Model Selection for Efficient and Deployable Quantum Sensors",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-8006-8256",
+        "authenticated-orcid": false,
+        "given": "José Luis",
+        "family": "Ávila-Jiménez",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Electronic and Computer Engineering, Universidad de C&#x00F3;rdoba, C&#x00F3;rdoba, Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0002-1301-3487",
+        "authenticated-orcid": false,
+        "given": "Ann-Sophie",
+        "family": "Bülter",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electrical Engineering and Computer Science, FH M&#x00FC;nster&#x2014;University of Applied Sciences, Steinfurt, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0006-9490-4204",
+        "authenticated-orcid": false,
+        "given": "Ludwig",
+        "family": "Horsthemke",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electrical Engineering and Computer Science, FH M&#x00FC;nster&#x2014;University of Applied Sciences, Steinfurt, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3560-1407",
+        "authenticated-orcid": false,
+        "given": "Francisco J.",
+        "family": "Rodriguez-Lozano",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electronic and Computer Engineering, Universidad de C&#x00F3;rdoba, C&#x00F3;rdoba, Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8312-1729",
+        "authenticated-orcid": false,
+        "given": "Manuel",
+        "family": "Ortiz-Lopez",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electronic and Computer Engineering, Universidad de C&#x00F3;rdoba, C&#x00F3;rdoba, Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6937-468X",
+        "authenticated-orcid": false,
+        "given": "Peter",
+        "family": "Glösekötter",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electrical Engineering and Computer Science, FH M&#x00FC;nster&#x2014;University of Applied Sciences, Steinfurt, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "IEEE Sensors Journal",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          15
+        ]
+      ]
+    },
+    "volume": "25",
+    "issue": "24",
+    "page": "44473-44481",
+    "article-number": null
+  },
+  {
+    "key": "acosta2010",
+    "DOI": "10.1103/PhysRevLett.104.070801",
+    "title": "Temperature Dependence of the Nitrogen-Vacancy Magnetic Resonance in Diamond",
+    "authors": [
+      {
+        "given": "V. M.",
+        "family": "Acosta",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "E.",
+        "family": "Bauch",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M. P.",
+        "family": "Ledbetter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "A.",
+        "family": "Waxman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "L.-S.",
+        "family": "Bouchard",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "D.",
+        "family": "Budker",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Physical Review Letters",
+    "published": {
+      "date-parts": [
+        [
+          2010,
+          2,
+          17
+        ]
+      ]
+    },
+    "volume": "104",
+    "issue": "7",
+    "page": null,
+    "article-number": "070801"
+  },
+  {
+    "key": "doherty2014",
+    "DOI": "10.1103/PhysRevB.90.041201",
+    "title": "Temperature shifts of the resonances of the<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:msup><mml:mi mathvariant=\"normal\">NV</mml:mi><mml:mo>−</mml:mo></mml:msup></mml:math>center in diamond",
+    "authors": [
+      {
+        "given": "M. W.",
+        "family": "Doherty",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "V. M.",
+        "family": "Acosta",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "A.",
+        "family": "Jarmola",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M. S. J.",
+        "family": "Barson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "N. B.",
+        "family": "Manson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "D.",
+        "family": "Budker",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "L. C. L.",
+        "family": "Hollenberg",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Physical Review B",
+    "published": {
+      "date-parts": [
+        [
+          2014,
+          7,
+          28
+        ]
+      ]
+    },
+    "volume": "90",
+    "issue": "4",
+    "page": null,
+    "article-number": "041201"
+  },
+  {
+    "key": "degen2017",
+    "DOI": "10.1103/RevModPhys.89.035002",
+    "title": "Quantum sensing",
+    "authors": [
+      {
+        "given": "C. L.",
+        "family": "Degen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "F.",
+        "family": "Reinhard",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "P.",
+        "family": "Cappellaro",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Reviews of Modern Physics",
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          7,
+          25
+        ]
+      ]
+    },
+    "volume": "89",
+    "issue": "3",
+    "page": null,
+    "article-number": "035002"
+  },
+  {
+    "key": "kucsko2013",
+    "DOI": "10.1038/nature12373",
+    "title": "Nanometre-scale thermometry in a living cell",
+    "authors": [
+      {
+        "given": "G.",
+        "family": "Kucsko",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "P. C.",
+        "family": "Maurer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "N. Y.",
+        "family": "Yao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M.",
+        "family": "Kubo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "H. J.",
+        "family": "Noh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "P. K.",
+        "family": "Lo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "H.",
+        "family": "Park",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M. D.",
+        "family": "Lukin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Nature",
+    "published": {
+      "date-parts": [
+        [
+          2013,
+          7,
+          31
+        ]
+      ]
+    },
+    "volume": "500",
+    "issue": "7460",
+    "page": "54-58",
+    "article-number": null
+  },
+  {
+    "key": "dreau2011",
+    "DOI": "10.1103/PhysRevB.84.195204",
+    "title": "Avoiding power broadening in optically detected magnetic resonance of single NV defects for enhanced dc magnetic field sensitivity",
+    "authors": [
+      {
+        "given": "A.",
+        "family": "Dréau",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M.",
+        "family": "Lesik",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "L.",
+        "family": "Rondin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "P.",
+        "family": "Spinicelli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "O.",
+        "family": "Arcizet",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "J.-F.",
+        "family": "Roch",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "V.",
+        "family": "Jacques",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Physical Review B",
+    "published": {
+      "date-parts": [
+        [
+          2011,
+          11,
+          23
+        ]
+      ]
+    },
+    "volume": "84",
+    "issue": "19",
+    "page": null,
+    "article-number": "195204"
+  },
+  {
+    "key": "barry2020",
+    "DOI": "10.1103/RevModPhys.92.015004",
+    "title": "Sensitivity optimization for NV-diamond magnetometry",
+    "authors": [
+      {
+        "given": "John F.",
+        "family": "Barry",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4905-8564",
+        "authenticated-orcid": true,
+        "given": "Jennifer M.",
+        "family": "Schloss",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Erik",
+        "family": "Bauch",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Matthew J.",
+        "family": "Turner",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Connor A.",
+        "family": "Hart",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Linh M.",
+        "family": "Pham",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ronald L.",
+        "family": "Walsworth",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Reviews of Modern Physics",
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          3,
+          31
+        ]
+      ]
+    },
+    "volume": "92",
+    "issue": "1",
+    "page": null,
+    "article-number": "015004"
+  },
+  {
+    "key": "yamamoto2025",
+    "DOI": "10.35848/1882-0786/adac2a",
+    "title": "Nanodiamond quantum thermometry assisted with machine learning",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0009-0005-1355-711X",
+        "authenticated-orcid": true,
+        "given": "Kouki",
+        "family": "Yamamoto",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kensuke",
+        "family": "Ogawa",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Moeta",
+        "family": "Tsukamoto",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yuto",
+        "family": "Ashida",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kento",
+        "family": "Sasaki",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kensuke",
+        "family": "Kobayashi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Applied Physics Express",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          1
+        ]
+      ]
+    },
+    "volume": "18",
+    "issue": "2",
+    "page": "025001",
+    "article-number": null
+  },
+  {
+    "key": "rajpal2025",
+    "DOI": "10.1364/OE.542460",
+    "title": "Evaluating probabilistic and data-driven inference models for fiber-coupled NV-diamond temperature sensors",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0009-0002-7907-467X",
+        "authenticated-orcid": true,
+        "given": "Shraddha",
+        "family": "Rajpal",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Clemson University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2388-9856",
+        "authenticated-orcid": true,
+        "given": "Zeeshan",
+        "family": "Ahmed",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "National Institute of Standards and Technology"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tyrus",
+        "family": "Berry",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/02jqj7156",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Optics Express",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          23
+        ]
+      ]
+    },
+    "volume": "33",
+    "issue": "9",
+    "page": "19037",
+    "article-number": null
+  },
+  {
+    "key": "fujisaku2021",
+    "DOI": "10.1021/acsmeasuresciau.1c00009",
+    "title": "Machine-Learning Optimization of Multiple Measurement Parameters Nonlinearly Affecting the Signal Quality",
+    "authors": [
+      {
+        "given": "Takahiro",
+        "family": "Fujisaku",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Institute for Quantum Life Science, National Institutes for Quantum and Radiological Science and Technology, Anagawa 4-9-1, Inage-ku, Chiba 263-8555, Japan"
+          },
+          {
+            "name": "Department of Molecular Engineering, Graduate School of Engineering, Kyoto University, Nishikyo-Ku, Kyoto 615-8510, Japan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Frederick Tze Kit",
+        "family": "So",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute for Quantum Life Science, National Institutes for Quantum and Radiological Science and Technology, Anagawa 4-9-1, Inage-ku, Chiba 263-8555, Japan"
+          },
+          {
+            "name": "Institute for Chemical Research, Kyoto University, Gokasho, Uji, Kyoto 611-0011, Japan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4415-9702",
+        "authenticated-orcid": true,
+        "given": "Ryuji",
+        "family": "Igarashi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute for Quantum Life Science, National Institutes for Quantum and Radiological Science and Technology, Anagawa 4-9-1, Inage-ku, Chiba 263-8555, Japan"
+          },
+          {
+            "name": "National Institute for Radiological Sciences, National Institute for Quantum and Radiological Science and Technology, Anagawa 4-9-1, Inage-ku, Chiba 263-8555, Japan"
+          },
+          {
+            "name": "JST, PRESTO, 4-1-8 Honcho, Kawaguchi, Saitama 332-0012, Japan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Masahiro",
+        "family": "Shirakawa",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute for Quantum Life Science, National Institutes for Quantum and Radiological Science and Technology, Anagawa 4-9-1, Inage-ku, Chiba 263-8555, Japan"
+          },
+          {
+            "name": "Department of Molecular Engineering, Graduate School of Engineering, Kyoto University, Nishikyo-Ku, Kyoto 615-8510, Japan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "ACS Measurement Science Au",
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          7,
+          1
+        ]
+      ]
+    },
+    "volume": "1",
+    "issue": "1",
+    "page": "20-26",
+    "article-number": null
+  },
+  {
+    "key": "tobin2017",
+    "DOI": "10.1109/IROS.2017.8202133",
+    "title": "Domain randomization for transferring deep neural networks from simulation to the real world",
+    "authors": [
+      {
+        "given": "Josh",
+        "family": "Tobin",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Rachel",
+        "family": "Fong",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alex",
+        "family": "Ray",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jonas",
+        "family": "Schneider",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wojciech",
+        "family": "Zaremba",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pieter",
+        "family": "Abbeel",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "2017 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          9
+        ]
+      ]
+    },
+    "volume": null,
+    "issue": null,
+    "page": "23-30",
+    "article-number": null
+  },
+  {
+    "key": "he2016",
+    "DOI": "10.1109/CVPR.2016.90",
+    "title": "Deep Residual Learning for Image Recognition",
+    "authors": [
+      {
+        "given": "Kaiming",
+        "family": "He",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xiangyu",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shaoqing",
+        "family": "Ren",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jian",
+        "family": "Sun",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          6
+        ]
+      ]
+    },
+    "volume": null,
+    "issue": null,
+    "page": "770-778",
+    "article-number": null
+  },
+  {
+    "key": "an2021",
+    "DOI": "10.1088/1361-6501/abace7",
+    "title": "Nanodiamond ensemble-based temperature measurement in living cells and its limitations",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-9222-1761",
+        "authenticated-orcid": false,
+        "given": "Haechan",
+        "family": "An",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zechuan",
+        "family": "Yin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chandler",
+        "family": "Mitchell",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Abbas",
+        "family": "Semnani",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Amir R",
+        "family": "Hajrasouliha",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mahdi",
+        "family": "Hosseini",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Measurement Science and Technology",
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          20
+        ]
+      ]
+    },
+    "volume": "32",
+    "issue": "1",
+    "page": "015701",
+    "article-number": null
+  },
+  {
+    "key": "fujiwara2021",
+    "DOI": "10.1088/1361-6528/ac1fb1",
+    "title": "Diamond quantum thermometry: from foundations to applications",
+    "authors": [
+      {
+        "given": "Masazumi",
+        "family": "Fujiwara"
+      },
+      {
+        "given": "Yutaka",
+        "family": "Shikano"
+      }
+    ],
+    "journal": "Nanotechnology",
+    "published": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "32",
+    "page": "482002",
+    "article-number": null,
+    "verification": "PubMed34416739 and author institutional record"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "python": "3.9.13",
+  "numpy": "1.21.5",
+  "scipy": "1.9.1",
+  "torch": "2.7.1+cu118",
+  "classifier_parameters": 953257,
+  "regressor_parameters": 74001,
+  "state_predictions_match": true,
+  "max_neural_prediction_difference_C": 0.0,
+  "max_calibration_prediction_difference_C": 1.0400924566056347e-10,
+  "archived_state_accuracy": 0.990909090909091,
+  "checkpoints_sha256": {
+    "model_blind.pth": "595bb1c07b1d7a6001adb7d48781bcf3eef2787069a2b880dc476f70c92f4da0",
+    "model_full.pth": "32d5f81ca27200d6df3f8375c92af21458d4cbc2ca75b9fbd9a1356c282c011f",
+    "model_power_classifier_9groups.pth": "3e284537fe825a4ff22bf544113068d50c700dadcd16df5e9e7f357f8782a935"
+  },
+  "passed": true
+}

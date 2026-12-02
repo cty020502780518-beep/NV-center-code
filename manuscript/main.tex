@@ -1,0 +1,191 @@
+\documentclass[12pt]{iopjournal}
+\usepackage{amsmath,amssymb,booktabs,array,microtype,placeins}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\hypersetup{colorlinks=true,allcolors=blue,pdftitle={Lineshape-guided calibration selection for nitrogen-vacancy thermometry under varying laser and microwave powers}}
+\fancyhead[L]{\small\textsf{Spectrum-based calibration of NV thermometry}}
+\fancyhead[R]{\small Chu et al.}
+\setlength{\oddsidemargin}{3mm}
+\setlength{\evensidemargin}{3mm}
+\fancyhfoffset[L]{0pt}
+\renewcommand{\topfraction}{.92}
+\renewcommand{\textfraction}{.07}
+\renewcommand{\floatpagefraction}{.80}
+\renewcommand{\articletype}[1]{\noindent{\large\sffamily Measurement Science and Technology}\par\vspace{4mm}\noindent{\small\bfseries #1}\par\vspace{4mm}}
+\setlength{\emergencystretch}{2em}
+\newcommand{\degC}{\,^{\circ}\mathrm{C}}
+\begin{document}
+\articletype{Paper}
+\title{Lineshape-guided calibration selection for nitrogen-vacancy thermometry under varying laser and microwave powers}
+\author{Tianyu Chu, Libin Huang\textsuperscript{*}, Liye Zhao and Yuhai Wang}\par
+\affil{School of Instrument Science and Engineering, Southeast University, Nanjing 210096, China\\
+Key Laboratory of Micro-Inertial Instruments and Advanced Navigation Technology, Ministry of Education, Nanjing 210096, China\\
+State Key Laboratory of Comprehensive PNT Network and Equipment Technology, Southeast University, Nanjing 210096, China}\par
+\email{\textsuperscript{*}huanglibin@seu.edu.cn}\par
+\keywords{nitrogen-vacancy centre, thermometry, excitation-state identification, power compensation, conditional calibration, spectral augmentation}
+\begin{abstract}
+Changes in laser and microwave excitation can alter the conversion between resonance frequency and temperature in a diamond nitrogen-vacancy (NV) thermometer. We select the calibration from the measured resonance lineshape when the excitation settings are unavailable to the temperature readout. A residual classifier identifies the nominal laser and microwave combination, and a double-Lorentzian fit supplies the resonance centre. We tested nine combinations on one mounted diamond between $40$ and $80\degC$. Apparent temperature coefficients relative to a platinum resistance thermometer ranged from $-96.2$ to $-86.9$ kHz K$^{-1}$. The classifier identified the setting for 109 of 110 evaluation spectra. For the same fitted centres, the mean absolute temperature error fell from $0.644\degC$ with a global calibration to $0.406\degC$ with state-specific offsets and a shared slope. Allowing both offset and slope to vary by state gave $0.306\degC$. A neural temperature regressor using the same inferred settings gave $0.307\degC$. After excluding two records that exactly matched training inputs, the global and state-specific fitted readouts gave $0.638$ and $0.304\degC$, respectively. In this calibrated operating range, most of the gain came from selecting the temperature conversion for the excitation state.
+\end{abstract}
+
+\section{Introduction}
+Diamond nitrogen-vacancy (NV) centres permit optical readout of a temperature-sensitive spin resonance \cite{doherty2013nitrogen,degen2017quantum}, including measurements in small volumes and living cells \cite{kucsko2013nanometre,plakhotnik2014all,fujiwara2021diamond}. Converting a fitted resonance centre to temperature requires a calibration under specified measurement conditions \cite{dedyulin2022}. If a spectrum is separated from its acquisition record, the frequency can remain available while the choice of calibration becomes ambiguous. In our files, the spectral table stores frequency, contrast and pointwise error. The microwave setting appears in a separate configuration sheet, and the filename records the laser--microwave pair. We therefore ask whether a readout receiving only the spectral array can recover the setting well enough to select the calibration.
+
+In continuous-wave optically detected magnetic resonance (CW-ODMR), the laser excites fluorescence while a microwave field drives the spin transitions. Both powers affect the contrast and width of the resonances \cite{dreau2011avoiding,kehayias2014microwave,barry2020sensitivity,song2023effects}. Jensen et al.\ measured how the linewidth and contrast of an NV ensemble changed as the optical and microwave powers were varied \cite{jensen2013}. Optical absorption and microwave heating can also raise the sample temperature \cite{szczuka2017laser,wang2022heating,wang2023correction}. A change of excitation can therefore alter both the shape of a dip and the temperature at which its frequency is measured.
+
+The zero-field splitting $D$ has a measurable temperature dependence, and its derivative varies with temperature \cite{acosta2010temperature,doherty2014temperature,ivady2014pressure,cambria2023}. Ouyang et al.\ measured the shifts caused by laser and microwave heating, corrected the optical contribution, and fitted $D(T)$ at a selected operating point \cite{ouyang2023}. Yang et al.\ similarly optimised the excitation of a fibre-coupled NV thermometer \cite{yang2023}. When an instrument switches among several calibrated settings, a frequency measurement alone may correspond to several reference temperatures. For measurements made at several settings, each operating point can have its own frequency offset and apparent temperature coefficient.
+
+Fibre-based NV thermometry has been demonstrated using microwave delivery and differential optical detection \cite{fedotov2014}. Spectral fitting \cite{feng2014}, multipoint frequency-shift estimation \cite{fujiwara2020odmr} and studies of ensemble nanodiamonds \cite{an2021} address how reliably the temperature-sensitive signal can be measured. Machine learning has been used to recover magnetic information from diamond sensors \cite{tsukamoto2022accurate,zhang2024deep,avila2025enhancing_sensors,yao2026deeplearning}, to estimate temperature from optical measurements \cite{yamamoto2025nanodiamond,wang2026temperature,rajpal2024evaluating}, and to choose measurement parameters \cite{fujisaku2021}. In our thermometer, the resonance centre supplies the temperature-sensitive observable and the lineshape supplies the excitation label needed to interpret it.
+
+We tested three laser settings and three microwave settings on one thermometer, treating the nominal power labels as unavailable at readout. When reliable setting metadata are available, they can select the calibration directly. Our baseline applies a single calibration line to every double-Lorentzian centre. For the same fitted centres, we then use the setting predicted by Stage I to select one of nine parallel lines (separate offsets, common slope) or one of nine lines with separate offsets and slopes. A fourth readout passes the spectrum and the same predicted setting to a neural temperature regressor (Stage II). Repeating the conditional readouts with the recorded settings lets us examine the effect of a classification error separately.
+
+\section{Measurement and conditional-calibration method}
+\subsection{Apparatus and excitation-state matrix}
+The sensing element was an ensemble of NV centres in diamond operated without an applied static magnetic field. A 532 nm beam on a CIQTEK Diamond II spectrometer was modulated by an acousto-optic modulator and focused onto the sample through an objective. We applied the microwave field through a near-field antenna and recorded the red fluorescence with an avalanche photodiode at 200 frequency points per sweep. The nominal scan range was 2858--2878 MHz. For fitting we used the frequencies stored with each spectrum, including any offset from the nominal grid.
+
+Polyimide tape held the diamond and microwave antenna against a copper heat spreader. A PT100 resistance thermometer on the rear face of the copper provided the reference temperature $T_{\rm ref}$ for a closed-loop controller (Yudian AI-828). We allowed more than 30 min for equilibration at each set point over $40$--$80\degC$. We varied the nominal laser setting among 20, 50 and 100\% and the nominal microwave setting among $-5$, 0 and $+5$ dBm. The resulting nine settings describe instrument controls. The calibration relates resonance frequency to the temperature measured on the copper side of this assembly.
+
+\subsection{Spectral observable and apparent calibration}
+At zero applied field the two resonances of the ensemble occur near $D-E$ and $D+E$, where $2E$ is the doublet separation. Averaging the two fitted frequencies gives the centre even when their depths differ. For fluorescence contrast $s$ at microwave frequency $f$, we fit
+\begin{equation}
+ s(f)=c-\sum_{j=1}^{2}\frac{A_j}{1+[(f-f_j)/\gamma_j]^2},\qquad
+ \widehat D=\frac{f_1+f_2}{2},
+ \label{eq:doublet}
+\end{equation}
+where $c$ is the baseline and $A_j$, $f_j$ and $\gamma_j$ are the dip depth, centre and half-width at half maximum of resonance $j$. Each spectrum is fitted once on its acquired 200-point grid. All subsequent temperature calibrations use that same value of $\widehat D$.
+
+For state $i$, an apparent calibration is fitted against the reference:
+\begin{equation}
+ D_i(T_{\rm ref})=a_i+k_i(T_{\rm ref}-T_0),\qquad T_0=60\degC.
+ \label{eq:cal}
+\end{equation}
+In this parametrisation $a_i$ is the fitted doublet frequency at $60\degC$, near the middle of the working interval. It is related to the intercept of the conventional line $D_i=k_iT_{\rm ref}+b_i$ by $a_i=b_i+k_iT_0$. Once Stage I has identified state $\widehat i$, inversion gives
+\begin{equation}
+ \widehat T=T_0+\frac{\widehat D-a_{\widehat i}}{k_{\widehat i}}.
+ \label{eq:inverse}
+\end{equation}
+
+The nine slopes ranged from $-96.2$ to $-86.9$ kHz K$^{-1}$ (figure~\ref{fig:calibration}). The choice of calibration matters even for a precisely specified centre frequency. At 2866.800 MHz the 50\%/$-5$ dBm line gives $60.62\degC$, whereas the 100\%/$+5$ dBm line gives $58.69\degC$ (supplementary table S1). These lines include the response of the mounted sample relative to the copper-side thermometer. Spin--strain coupling can also shift NV resonances \cite{udvarhelyi2018}, although the measurements provide no separate estimate of its contribution.
+
+\begin{figure}[tb]
+\centering\includegraphics[width=\linewidth]{figures/Figure1.pdf}
+\caption{Measured ODMR spectra and state-specific temperature calibrations. At $60\degC$, (a) compares three nominal laser settings at 0 dBm and (b) compares three microwave settings at 50\% laser excitation. Each curve averages two measured spectra. (c) Fitted doublet centres and the calibration line for the 50\%/0 dBm state ($n=17$ distinct calibration spectra). (d) Magnitudes of the nine fitted slopes. Each marker represents one calibration, with small horizontal offsets for legibility.}
+\label{fig:calibration}
+\end{figure}
+
+\subsection{Excitation-state identification and alternative readouts}
+Stage I is a one-dimensional residual classifier \cite{he2016deep}. For neural inference we interpolated each spectrum onto a common 400-point grid over 2858--2878 MHz, using the endpoint contrast outside the exported frequency range. Per-spectrum minimum--maximum normalisation centres the input range at zero. An initial convolution is followed by residual stages with 64, 128 and 256 channels, global average pooling and a nine-class output. The model has 953\,257 trainable parameters. The largest output score selects one of the nine nominal laser--microwave pairs.
+
+The main readout combines this state with equations~\eqref{eq:doublet} and \eqref{eq:inverse}. For comparison, Stage II is a 74\,001-parameter dual-stream temperature regressor. A normalised-spectrum convolutional branch supplies 64 shape features, an unnormalised-spectrum dense branch supplies 32 features, and the normalised settings $(P_L/100,P_{\rm MW}/5)$ are embedded into 16 features. A fused regressor converts the 112 features to temperature. In the cascade the settings come from Stage I. A separate blind regressor omits the state embedding. Figure~\ref{fig:workflow} traces both temperature readouts from their shared state estimate.
+
+\begin{figure}[tb]
+\centering\includegraphics[width=\linewidth]{figures/Figure2.pdf}
+\caption{Two temperature readouts share the excitation state inferred by Stage I. The outer dashed path uses the state to select the slope and offset for the fitted doublet centre. In the second path, Stage II takes the spectrum and the inferred settings as inputs.}
+\label{fig:workflow}
+\end{figure}
+
+\subsection{Measured-spectrum augmentation and training}
+Measured templates are translated along the frequency axis using their state relation. For a template centre $D_s$ and target temperature $T^*$,
+\begin{equation}
+ \Delta f_i=k_iT^*+b_i-D_s.
+ \label{eq:shift}
+\end{equation}
+Interpolation translates the waveform while retaining measured doublet morphology. Gaussian noise, baseline offsets and small linear tilts diversify the inputs. This measured-template approach is related to domain randomisation \cite{tobin2017domain}; it does not simulate every change of lineshape or heat transfer. The original implementation generates 50\,000 training spectra over $35$--$85\degC$, with a fixed $30$--$90\degC$ temperature-output normalisation window. A separate 5000-spectrum synthetic collection was used for checkpoint selection. It covers four states and is not an independent final test.
+
+Stage I minimises a classification loss. Stage II uses Adam, a mean-squared temperature loss and a batch size of 128. Both checkpoints are frozen before the archived readouts are compared. In the auxiliary experiments in section~\ref{sec:transfer}, all augmentation conditions use the same classifier architecture and optimisation schedule.
+
+Figure~\ref{fig:setup} shows the optical and thermal instrument assembly used to acquire the measured spectra.
+
+\begin{figure}[tb]
+\centering\includegraphics[width=.57\linewidth]{figures/Figure3.pdf}
+\caption{Measurement platform. (a) Optical excitation and fluorescence collection, near-field microwave antenna and temperature controller. (b) The diamond and antenna are clamped against the copper heat spreader. The PT100 measures the rear-face temperature.}
+\label{fig:setup}
+\end{figure}
+
+\section{Evaluation design}
+\subsection{Data lineage and evaluation domains}
+The released source collection contains 104 files representing 103 distinct numerical spectra. Original training inputs comprise 96 files representing 95 distinct spectra; one duplicate receives its original file-level weight in the reproduced calibration. Three records at the 50\%/0 dBm state and $42$, $48$ and $68\degC$ had been flagged before training for large disagreement and poor repeatability. They were excluded from original training and augmentation. 
+
+The evaluation set comprises 110 spectra reported by the experimenter as measurements. We checked the exported frequency, contrast and error columns against the 103 distinct spectra in the source collection. Ten records matched exactly, including two that also occurred in the 95 distinct training inputs. The other 100 evaluation records had no exact counterpart in the source collection. All four readouts were applied to the same 110 records. We repeated the comparison after excluding the two training matches ($n=108$) and, separately, after applying the original repeatability screen ($n=107$).
+
+We also tested the calibration on held-out original measurements. In two complementary splits, we fitted the calibration to 51 records and tested it on 49, exchanging repeat measurements between the two sets. In a separate test, we fitted the calibration at $40$, $60$ and $80\degC$ and evaluated it on 45 records at the remaining temperatures. Supplementary section S3 gives the assignment rules.
+
+\subsection{Calibration models and error metrics}
+We fitted all three models to the same 96 calibration files. The global model has one offset and one slope, $(a_g,k_g)$. The parallel-line model fits nine offsets $a_i$ jointly with a common slope $k_c$. The third model fits both $a_i$ and $k_i$ separately for each state. The fitted centre $\widehat D$ is identical across comparisons, and both state-dependent readouts receive the same label from Stage I.
+
+We calculated mean absolute error (MAE), root-mean-square error (RMSE) and the empirical 95th percentile of absolute error against $T_{\rm ref}$. For comparison, we repeated the conversion with the recorded settings. The error percentiles describe the observed distribution of reference errors in the evaluation set.
+
+\section{Results}
+\subsection{State recognition and compensation}
+The classifier recovered the recorded excitation pair for 109 of 110 spectra ($99.1\%$). The one error occurred at $48\degC$ and 0 dBm, where Stage I assigned a 50\% laser spectrum to the 100\% setting. This spectrum was one of the three flagged for poor repeatability before training.
+
+The global conversion yields a temperature MAE of $0.644\degC$ (table~\ref{tab:main} and figure~\ref{fig:results}). Selecting a separate reference-frequency offset for each state lowers the error to $0.406\degC$. Allowing a separate slope removes a further $0.100\degC$, bringing the MAE to $0.306\degC$. Relative to the global conversion, the combined reduction is 52.5\%. Repeating the comparison on the 107 records that pass the original repeatability screen gives the same ordering.
+
+\begin{table}[tb]
+\centering
+\caption{Frozen-model comparison on the experimental evaluation set. Errors relative to PT100 are in $^{\circ}$C. Conditional methods use inferred states. The global line is fitted on the same calibration input as the other linear models.}
+\label{tab:main}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Readout & MAE & RMSE & 95th percentile\\\midrule
+Double-L + global line & 0.644 & 0.793 & 1.360\\
+Double-L + state offsets, common $k$ & 0.406 & 0.555 & 1.008\\
+Double-L + state offsets and $k_i$ & 0.306 & 0.444 & 0.537\\
+Stage I + Stage II & 0.307 & \input{data/neural_rmse.tex} & \input{data/neural_p95.tex}\\\midrule
+\multicolumn{4}{@{}l}{Screened 107-record sensitivity check (MAE)}\\
+Global / offsets / offsets and slopes & \multicolumn{3}{r}{0.613 / 0.367 / 0.266}\\
+Stage I + Stage II & \multicolumn{3}{r}{0.266}\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[tb]
+\centering\includegraphics[width=\linewidth]{figures/Figure4.pdf}
+\caption{Temperature compensation across the nine nominal operating states ($n=110$ evaluation spectra). (a) MAE for three conversions of the same fitted doublet centre and for Stage I with neural temperature readout. (b) For each recorded laser and microwave setting, the vertical segment joins the global and fully compensated MAEs. The compensated readout uses the inferred state. (c) Difference between the neural and fitted temperature readouts for each spectrum. The dashed line denotes agreement. (d) Fitted-centre estimates using the inferred state against the PT100 reference. The dashed line is the identity.}
+\label{fig:results}
+\end{figure}
+
+The benefit varies across operating settings. At 50\% laser excitation and $-5$ dBm, offset correction accounts for nearly the entire gain ($0.936$ to $0.220\degC$). At 50\% and $+5$ dBm, the offset accounts for a smaller share ($0.814$ to $0.643\degC$), and fitting the state slope lowers the MAE to $0.343\degC$. At 20\% and $-5$ dBm the global line already gives $0.276\degC$, leaving relatively little to recover ($0.259\degC$ after both corrections).
+
+\subsection{Contribution of the temperature backend}
+With the same inferred states, the dual-stream readout gives $0.307\degC$ MAE, within $0.001\degC$ of fitting and conditional calibration. With the recorded states the two readouts both give $0.320\degC$. The direction of this small difference can be traced to the single misclassified $48\degC$ record. The neural readout returned $50.73\degC$ with its recorded state and $49.20\degC$ with the inferred state, explaining why using the recorded label slightly increases the aggregate error. The neural regressor trained without an excitation input gives $0.407\degC$.
+
+Although aggregate MAEs nearly coincide, individual temperature estimates from the two readouts differ by $0.058\degC$ on average in absolute value (figure~\ref{fig:results}(c)). Figure~\ref{fig:cdf} shows that 105 of 110 conditional fitted estimates and 106 of 110 neural estimates are within $0.6\degC$ of the reference, compared with 59 estimates under the global calibration. Stage II provides direct inference without iterative Lorentzian fitting during readout, but no hardware latency or energy advantage is established. The supplementary noise-injection experiment characterises the dispersion of repeated predictions under added contrast noise.
+
+\begin{figure}[tb]
+\centering\includegraphics[width=\linewidth]{figures/Figure5.pdf}
+\caption{Fraction of the 110 evaluation spectra with absolute temperature error at or below each threshold. At $0.6\degC$ (dotted line), the fraction increases from 53.6\% for the global calibration to 79.1\% with state offsets and 95.5\% when slopes also vary by state. Stage I with the neural readout gives 96.4\%.}
+\label{fig:cdf}
+\end{figure}
+
+\subsection{Published calibration and source-held-out controls}
+Ouyang et al.\ calibrated $D(T)$ after correcting the effect of laser heating at a fixed microwave setting \cite{ouyang2023}. Their quadratic law predicts a change in local sensitivity from about $-79$ to $-93$ kHz K$^{-1}$ over our temperature interval. This range overlaps the apparent slopes in our instrument. An overlap in sensitivity does not specify the reference frequency for a given sample and setting. This second piece of information enters our readout through the state offset $a_i$.
+
+To test whether curvature could account for the observed differences, we fitted a quadratic $D(T)$ to our own calibration data and inverted it to estimate temperature. On the evaluation spectra, the global quadratic gave an MAE of $0.720\degC$. Retaining a common quadratic shape and selecting the offset with Stage I reduced the MAE to $0.543\degC$. Ouyang et al.\ characterised excitation-induced heating on their own apparatus. Our comparison tests the shape of the calibration curve on the present mount.
+
+The ranking changed when calibration and test spectra came from different original records. Across the two repeat splits, mean MAE using recorded settings fell from $0.860\degC$ for the global line to $0.762\degC$ with state offsets and $0.669\degC$ with separate slopes. A common quadratic with state offsets gave the lowest error of these fits ($0.604\degC$). Holding out entire temperatures reversed the order of the global and state-specific lines. The global line gave $0.695\degC$, compared with $0.768\degC$ for parallel lines and $0.743\degC$ for separate slopes.
+
+\subsection{Effect of measured-template augmentation}\label{sec:transfer}
+Four training conditions use the original Stage I architecture, matched optimisation and three seeds: resampling original templates, noise/baseline perturbations only, common-coefficient shifts, and state-calibration shifts. The held-out-temperature control has 45 original spectra, with no outer-test spectrum used as a template. Mean state accuracies are $60.0\%$, $61.5\%$, $74.1\%$ and $72.6\%$. The corresponding conditional-readout MAEs are $0.975$, $0.954$, $0.974$ and $0.924\degC$.
+
+The common shift gave the highest mean classification accuracy, whereas shifting each template along its state calibration gave the lowest mean temperature error. For a misclassified spectrum, the change in the temperature estimate depends on which two calibrations are evaluated at the fitted frequency. In the repeat splits, shifts based on the state calibration changed mean accuracy from $71.4\%$ to $72.1\%$, while temperature MAE increased from $0.818$ to $0.933\degC$.
+
+\section{Discussion and measurement limits}
+At 50\% laser excitation, the parallel lines captured nearly all the improvement at $-5$ dBm but left appreciable error at $+5$ dBm. Equation~\eqref{eq:inverse} helps interpret the difference. For two lines with the same centre frequency at $60\degC$, changing the slope has no effect at that point. The temperature estimates diverge as the fitted frequency moves away from it. In the independent fits both slope and offset were re-estimated, so the additional gain measures the benefit of allowing separate slopes.
+
+The calibration also depends on the thermal interface. A constant temperature difference between the diamond and PT100 primarily changes the intercept. A gradient that varies over the temperature interval can also affect the measured slope. Independent measurements of the local diamond temperature would be needed to separate these contributions from changes in intrinsic sensitivity. For this reason the coefficients in supplementary table S1 describe the thermometer in its measured configuration.
+
+Optical surface thermometry provides a useful distinction between calibrating a probe against a reference and validating the surface temperature it reports. Rosso et al.\ used a metal phase change for the latter check in phosphor thermometry \cite{rosso2020}. In a lifetime-based phosphor thermometer, Cai et al.\ quantified how calibration errors propagate to the temperature result \cite{cai2026}. In the present apparatus, the available reference is on the copper side of the mount.
+
+At $80\degC$ the Class A PT100 tolerance is $\pm(0.15+0.002\times80)=\pm0.31\degC$. The controller's stated readout error is 0.2\% of its $320\degC$ full span, or $\pm0.64\degC$. These specification limits and the unmeasured diamond--copper temperature difference prevent an independent determination of absolute diamond-temperature uncertainty \cite{gum2008}. Table~\ref{tab:main} quantifies prediction error relative to the recorded PT100 temperature.
+
+Removing the two exact training matches changes the global and state-specific MAEs from $0.644$ and $0.306\degC$ to $0.638$ and $0.304\degC$, respectively. This check addresses exact record reuse. The exported frequency axes and error columns show evidence of common processing (supplementary section S1), and matching numerical records alone cannot establish independence between acquisitions. Performance after remounting the diamond or between calibrated power settings remains untested.
+
+\section{Conclusion}
+Across nine laser--microwave settings, the ODMR spectrum contained enough information to select a temperature calibration for the fitted doublet centre. On the 110 evaluation spectra, correcting the offset and slope reduced the MAE from $0.644$ to $0.306\degC$. A neural readout using the same inferred setting gave $0.307\degC$. On original repeat spectra, state-specific calibration also improved agreement with the PT100 when the settings were supplied. The global line performed better at held-out temperatures, which limits the case for fitting separate slopes when only a few calibration temperatures are available.
+
+\section*{Conflict of interest}
+The authors declare no conflicts of interest.
+
+\data{Released code and measurement files are available at \href{https://github.com/cty020502780518-beep/NV-center-code}{github.com/cty020502780518-beep/NV-center-code}. The accompanying source package contains calibration inputs, archived predictions, partition manifests and Python scripts for the tables and figures. The supplementary material describes the file comparisons and the limits of the acquisition records.}
+\suppdata{Supplementary material provides the calibration table, lineage checks, source-held-out controls, augmentation ablation, functional-form comparison and interpretation of the archived noise experiment.}
+\FloatBarrier
+\input{references.tex}
+\end{document}
