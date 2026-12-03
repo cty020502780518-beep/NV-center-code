@@ -1,87 +1,87 @@
 {
   "main": {
     "page_count": 12,
-    "bytes": 1760609,
+    "bytes": 1761533,
     "pages": [
       {
         "page": 1,
-        "characters": 3663,
+        "characters": 3649,
         "unresolved_marker": false,
         "text_outside_page": []
       },
       {
         "page": 2,
-        "characters": 3780,
+        "characters": 3837,
         "unresolved_marker": false,
         "text_outside_page": []
       },
       {
         "page": 3,
-        "characters": 2576,
+        "characters": 2323,
         "unresolved_marker": false,
         "text_outside_page": []
       },
       {
         "page": 4,
-        "characters": 3455,
+        "characters": 3473,
         "unresolved_marker": false,
         "text_outside_page": []
       },
       {
         "page": 5,
-        "characters": 1920,
+        "characters": 2179,
         "unresolved_marker": false,
         "text_outside_page": []
       },
       {
         "page": 6,
-        "characters": 3134,
+        "characters": 2940,
         "unresolved_marker": false,
         "text_outside_page": []
       },
       {
         "page": 7,
-        "characters": 3018,
+        "characters": 2992,
         "unresolved_marker": false,
         "text_outside_page": []
       },
       {
         "page": 8,
-        "characters": 3027,
+        "characters": 3041,
         "unresolved_marker": false,
         "text_outside_page": []
       },
       {
         "page": 9,
-        "characters": 3096,
+        "characters": 3644,
         "unresolved_marker": false,
         "text_outside_page": []
       },
       {
         "page": 10,
-        "characters": 3517,
+        "characters": 3057,
         "unresolved_marker": false,
         "text_outside_page": []
       },
       {
         "page": 11,
-        "characters": 3612,
+        "characters": 3636,
         "unresolved_marker": false,
         "text_outside_page": []
       },
       {
         "page": 12,
-        "characters": 1298,
+        "characters": 2323,
         "unresolved_marker": false,
         "text_outside_page": []
       }
     ],
     "log_problems": [],
-    "sha256": "3c08325cb12ae4eb06762e89520182cb5f5876d32cc80cf97303c7dbff7273b1"
+    "sha256": "51d991dce19704acce3aee0ab1d016b6f8866209e4ccf84748e7083bd6cee7bc"
   },
   "supplementary": {
     "page_count": 5,
-    "bytes": 91525,
+    "bytes": 91743,
     "pages": [
       {
         "page": 1,
@@ -97,24 +97,24 @@
       },
       {
         "page": 3,
-        "characters": 3455,
+        "characters": 3472,
         "unresolved_marker": false,
         "text_outside_page": []
       },
       {
         "page": 4,
-        "characters": 2973,
+        "characters": 3084,
         "unresolved_marker": false,
         "text_outside_page": []
       },
       {
         "page": 5,
-        "characters": 2218,
+        "characters": 2392,
         "unresolved_marker": false,
         "text_outside_page": []
       }
     ],
     "log_problems": [],
-    "sha256": "4908c69bcd003f9d69deb0baef117883a50bb7f70d34e8514ffb6d9c14e03145"
+    "sha256": "49783d4bec821bf5429f4296dd5692153bf1485f6d275d170810907c062c301d"
   }
 }
