@@ -1,0 +1,31 @@
+{
+  "n_archived": 110,
+  "n_paired": 100,
+  "excluded_sample_ids": [
+    0,
+    1,
+    2,
+    3,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+  ],
+  "excluded_training_matches": 2,
+  "setting_correct_archived": 109,
+  "setting_correct_paired": 100,
+  "gain_joint_vs_global_pct": 55.92632783999938,
+  "gain_cascade_vs_blind_pct": 26.182505283389713,
+  "n_improved_joint_vs_global": 80,
+  "n_worse_joint_vs_global": 20,
+  "n_abs_error_le_0.6_C": {
+    "global": 58,
+    "state_offset": 82,
+    "state_offset_and_slope": 99,
+    "Blind": 82,
+    "Cascade": 100
+  },
+  "mean_abs_joint_cascade_difference_C": 0.05969078925287569
+}

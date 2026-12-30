@@ -1,7 +1,7 @@
 """Verify frozen inference and the nested calibration comparison, without training.
 
-Run from any directory: python code/reproduce.py
-Writes only verification/reproduced_*.csv and verification/numerical_check.json.
+From the repository root: python manuscript/code/reproduce.py
+Writes replay outputs and the paired100 report under manuscript/verification/.
 """
 import os
 os.environ.setdefault('KMP_DUPLICATE_LIB_OK','TRUE')
@@ -13,6 +13,7 @@ import numpy as np
 import scipy,torch
 from scipy.optimize import curve_fit
 from networks import ResNet1D,DualStreamNet
+from reproduce_100 import build_report, write_report
 R=Path(__file__).resolve().parents[1];D=R/'data';Q=R/'verification'
 AX=np.linspace(2858,2878,400)
 AUX=np.array([[l/100,m/5] for l in [20,50,100] for m in [-5,0,5]],np.float32)
@@ -61,6 +62,8 @@ def main():
     for cohort,mask in [('all110',np.ones(len(truth),bool)),('no_exact_training_match108',exclude_training),('screened107',~ev['prior_flagged'])]:
         for method in ['global','state_offset','state_offset_and_slope','Cascade','Blind']:
             p=np.array([r[method] for r in predictions]);summary.append({'cohort':cohort,'method':method,'n':int(mask.sum()),**metrics(p[mask],truth[mask])})
+    paired = build_report(D, predictions)
+    summary.extend({'cohort': 'paired100', **row} for row in paired['table2'])
     cached=read(D/'archived_replay_predictions.csv')
     class_match=all(r['predicted_state']==int(c['predicted_class']) for r,c in zip(predictions,cached))
     max_neural=max(abs(r['Cascade']-float(c['Cascade'])) for r,c in zip(predictions,cached))
@@ -80,4 +83,5 @@ def main():
         if r['cohort']=='all110':print(r['method'],f"MAE={r['MAE']:.9f}")
     print('PASS' if check['passed'] else 'FAIL',json.dumps(check,ensure_ascii=False))
     if not check['passed']:raise SystemExit(1)
+    write_report(paired, Q/'paired100')
 if __name__=='__main__':main()
